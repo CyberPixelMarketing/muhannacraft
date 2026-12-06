@@ -1,5 +1,5 @@
 {
-  "_readme": "HOW TO EDIT — دليل التعديل | Edit this file, then run: node build.js | كل المحتوى هنا. عدّل هذا الملف ثم شغّل الأمر أعلاه.",
+  "_readme": "HOW TO EDIT — دليل التعديل | Edit this file, then run: node build.js | Optional per product: \"price\" (number, AED) enables Google Shopping rich results; \"gallery\" adds extra photos. | كل المحتوى هنا. عدّل هذا الملف ثم شغّل الأمر أعلاه.",
   "config": {
     "brand": "Muhanna Craft",
     "brandAr": "مهنّا كرافت",
@@ -21,7 +21,19 @@
     "bagsShippingNote": "Handbags: within 40 working days",
     "bagsShippingNoteAr": "الحقائب: خلال 40 يوم عمل",
     "madeToOrder": "This product is handcrafted for you upon order.",
-    "madeToOrderAr": "هذا المنتج يُصنع يدوياً خصيصاً لك عند الطلب."
+    "madeToOrderAr": "هذا المنتج يُصنع يدوياً خصيصاً لك عند الطلب.",
+    "googleSiteVerification": "",
+    "bingSiteVerification": "",
+    "indexNowKey": "8f3c2a9d71e64b5c9a0e4d2f6b1c7e35",
+    "foundingLineage": "1971",
+    "areaServed": [
+      "AE",
+      "SA",
+      "QA",
+      "KW",
+      "BH",
+      "OM"
+    ]
   },
   "story": {
     "ar": "بدأ كل شيء في متجر صغير في دمشق. في عام 1971، بدأ جدّي، محمد خالد طيارة، رحلته في صناعة الحقائب من الجلود في حي الصالحية. منذ تلك اللحظة، أصبحت الحرفية جزءاً من هوية عائلتنا. كأطفال، كنت أنا وأخي نقضي ساعات في ورشته… نراقب، نتعلّم، ونقع في حب التفاصيل الصغيرة. وهذا الشغف… بقي معنا. كبرنا، واتجهنا إلى عالم التكنولوجيا، وعملنا لأكثر من 15 عاماً في البرمجة والذكاء الاصطناعي. لكن حب الحرفة لم يغادرنا يوماً. واليوم، نعود إلى الجذور… بطريقتنا الخاصة. نمزج الجلد الطبيعي مع الخشب والصدف، لنصنع قطعاً عصرية، فريدة، ومليئة بالتفاصيل. مهنّا كرافت ليست مجرد منتجات، بل هي قصة عائلة… تراث… وشغف ينتقل عبر الأجيال.",
@@ -33,27 +45,113 @@
     {
       "slug": "hospitality",
       "en": "Hospitality",
-      "ar": "الضيافة"
+      "ar": "الضيافة",
+      "titleEn": "Luxury Hospitality & Majlis Pieces – Walnut & Mother-of-Pearl",
+      "titleAr": "قطع ضيافة ومجلس فاخرة من خشب الجوز والصدف",
+      "h1En": "Hospitality & Majlis Collection",
+      "h1Ar": "قطع الضيافة والمجلس",
+      "metaEn": "Handcrafted serving trays, incense burners (mabkhara), tissue boxes, coffee dishes and coasters in walnut, leather and mother-of-pearl. Made in Dubai.",
+      "metaAr": "صواني ضيافة، مباخر، علب مناديل، صحون قهوة وكوسترات فاخرة من خشب الجوز والجلد الطبيعي والصدف — مصنوعة يدوياً عند الطلب في دبي.",
+      "introEn": "Arabic hospitality is measured in details — the tray that carries the coffee, the mabkhara that greets a guest, the coaster under a cup of tea. Our hospitality collection brings walnut wood, natural crocodile-pattern leather and hand-inlaid mother-of-pearl to each of those moments. Every piece is made by hand to order, for homes, majlis rooms, hotel suites and offices across the UAE and the Gulf.",
+      "introAr": "الضيافة العربية تُقاس بالتفاصيل — الصينية التي تحمل القهوة، والمبخرة التي تستقبل الضيف، والكوستر تحت فنجان الشاي. تجمع مجموعة الضيافة من مهنّا كرافت خشب الجوز والجلد الطبيعي بنقشة التمساح والصدف المطعّم يدوياً في كل لحظة من هذه اللحظات. كل قطعة تُصنع يدوياً عند الطلب، للمنازل والمجالس وأجنحة الفنادق والمكاتب في الإمارات والخليج.",
+      "faq": [
+        {
+          "qEn": "What makes a good majlis gift?",
+          "aEn": "Pieces that are used every time guests arrive: a serving tray, a mabkhara (incense burner), a tissue box or a set of coffee dishes and coasters. Our hospitality pieces combine walnut wood with mother-of-pearl inlay and natural leather, so they suit both traditional and modern majlis interiors.",
+          "qAr": "ما هي أفضل هدية للمجلس؟",
+          "aAr": "القطع التي تُستخدم في كل زيارة: صينية ضيافة، مبخرة، علبة مناديل، أو طقم صحون قهوة وكوسترات. تجمع قطع الضيافة لدينا بين خشب الجوز وتطعيم الصدف والجلد الطبيعي، فتناسب المجالس التقليدية والعصرية معاً."
+        },
+        {
+          "qEn": "Can I order a matching hospitality set?",
+          "aEn": "Yes. Trays, coffee dishes, coasters and tissue boxes share the same materials and finish, so they can be ordered together as a coordinated set. Message us on WhatsApp with the pieces and quantities you need.",
+          "qAr": "هل يمكن طلب طقم ضيافة متناسق؟",
+          "aAr": "نعم. الصواني وصحون القهوة والكوسترات وعلب المناديل مصنوعة بنفس الخامات واللمسة النهائية، ويمكن طلبها معاً كطقم متناسق. راسلنا عبر واتساب بالقطع والكميات المطلوبة."
+        }
+      ]
     },
     {
       "slug": "candles",
       "en": "Candles",
-      "ar": "الشموع"
+      "ar": "الشموع",
+      "titleEn": "Luxury Candle Holders – Walnut Wood & Mother-of-Pearl Inlay",
+      "titleAr": "حوامل شموع فاخرة من خشب الجوز بتطعيم الصدف",
+      "h1En": "Candle Holders & Candle Trays",
+      "h1Ar": "حوامل وصواني الشموع",
+      "metaEn": "Handcrafted luxury candle holders, tealight holders and candle trays in walnut wood with mother-of-pearl inlay and natural leather. Made to order in Dubai, UAE.",
+      "metaAr": "حوامل شموع وصواني شموع فاخرة مصنوعة يدوياً من خشب الجوز المطعّم بالصدف والجلد الطبيعي — تُصنع عند الطلب في دبي.",
+      "introEn": "Candlelight is where mother-of-pearl comes alive: the shell catches the flame and throws soft colour across the walnut grain. Our candle holders, tealight holders and triple candle trays are handcrafted for dining tables, consoles and quiet corners — and make a considered gift for a new home, Ramadan evenings or a wedding.",
+      "introAr": "في ضوء الشموع يظهر جمال الصدف الحقيقي، إذ يلتقط اللهب ويعكس ألواناً ناعمة على عروق خشب الجوز. حوامل الشموع وصواني الشموع الثلاثية من مهنّا كرافت مصنوعة يدوياً لطاولات الطعام والكونسول والزوايا الهادئة — وهي هدية مميزة لبيت جديد أو لأمسيات رمضان أو للأعراس.",
+      "faq": [
+        {
+          "qEn": "Are the candle holders safe for real candles?",
+          "aEn": "They are designed for tealights and pillar candles placed in their holder or glass. As with any wooden piece, never leave a burning candle unattended and keep the flame away from the wood and leather.",
+          "qAr": "هل حوامل الشموع آمنة للشموع الحقيقية؟",
+          "aAr": "صُممت لشموع التي لايت والشموع الموضوعة في الحامل أو الكوب الزجاجي. وكما هو الحال مع أي قطعة خشبية، لا تترك الشمعة مشتعلة دون مراقبة وأبعد اللهب عن الخشب والجلد."
+        }
+      ]
     },
     {
       "slug": "business",
       "en": "Business",
-      "ar": "الأعمال"
+      "ar": "الأعمال",
+      "titleEn": "Luxury Executive Desk Accessories – Walnut & Mother-of-Pearl",
+      "titleAr": "إكسسوارات مكتب فاخرة من خشب الجوز والصدف",
+      "h1En": "Executive Desk & Business Gifts",
+      "h1Ar": "هدايا الأعمال وإكسسوارات المكتب",
+      "metaEn": "Walnut wood business card holders, pen bases, phone stands and cigar ashtrays with mother-of-pearl inlay. Luxury executive and corporate gifts, handcrafted in Dubai.",
+      "metaAr": "حوامل بطاقات عمل، قواعد أقلام، حوامل هواتف ومنافض سيجار من خشب الجوز المطعّم بالصدف — هدايا رجالية وهدايا شركات فاخرة مصنوعة يدوياً في دبي.",
+      "introEn": "An executive desk says a great deal before a word is spoken. Our business collection — card holders, pen bases, phone stands and cigar ashtrays — is shaped from solid walnut and inlaid by hand with mother-of-pearl. These pieces are a refined choice for corporate gifts, a new role or an office opening, and can be ordered in volume.",
+      "introAr": "المكتب يعبّر عن صاحبه قبل أن يتكلم. مجموعة الأعمال من مهنّا كرافت — حوامل البطاقات، قواعد الأقلام، حوامل الهواتف ومنافض السيجار — مشكّلة من خشب الجوز ومطعّمة يدوياً بالصدف. خيار راقٍ لهدايا الشركات، أو لمنصب جديد، أو لافتتاح مكتب، ويمكن طلبها بكميات.",
+      "faq": [
+        {
+          "qEn": "Do you supply executive gifts in volume for companies?",
+          "aEn": "Yes. Business pieces can be ordered in quantity for clients, partners and teams. Lead times depend on volume because every piece is handmade — message us on WhatsApp with quantities and your date.",
+          "qAr": "هل توفرون هدايا مكتبية بكميات للشركات؟",
+          "aAr": "نعم. يمكن طلب قطع الأعمال بكميات للعملاء والشركاء وفرق العمل. تعتمد مدة التنفيذ على الكمية لأن كل قطعة تُصنع يدوياً — راسلنا عبر واتساب بالكمية والموعد المطلوب."
+        }
+      ]
     },
     {
       "slug": "bags",
       "en": "Bags",
-      "ar": "الحقائب"
+      "ar": "الحقائب",
+      "titleEn": "Luxury Leather Handbags with Walnut & Mother-of-Pearl Handle",
+      "titleAr": "حقائب يد فاخرة من الجلد الطبيعي بمقبض من خشب الجوز والصدف",
+      "h1En": "Handbags",
+      "h1Ar": "حقائب اليد",
+      "metaEn": "Hand-stitched natural croc-embossed leather handbags with a walnut wood and mother-of-pearl handle and detachable shoulder strap. Made to order in Dubai.",
+      "metaAr": "حقائب يد مخيطة يدوياً من الجلد الطبيعي بنقشة التمساح، بمقبض من خشب الجوز المطعّم بالصدف وحزام كتف قابل للفصل — تُصنع عند الطلب في دبي.",
+      "introEn": "Our handbags return to where the family craft began in 1971: leather bags made by hand in Damascus. Each bag is cut from natural croc-embossed leather, stitched entirely by hand and finished with a walnut handle inlaid with mother-of-pearl — a signature you will not find on any other bag. Because of the hand-stitching, handbags are made within 40 working days.",
+      "introAr": "تعود حقائبنا إلى حيث بدأت حرفة العائلة عام 1971: حقائب جلدية تُصنع يدوياً في دمشق. كل حقيبة مقصوصة من الجلد الطبيعي بنقشة التمساح، ومخيطة يدوياً بالكامل، ومزيّنة بمقبض من خشب الجوز المطعّم بالصدف — بصمة لن تجدها في أي حقيبة أخرى. وبسبب الخياطة اليدوية تُصنع الحقائب خلال 40 يوم عمل.",
+      "faq": [
+        {
+          "qEn": "How long does a handbag take?",
+          "aEn": "Handbags are made within 40 working days because they are cut and stitched entirely by hand.",
+          "qAr": "كم تستغرق صناعة الحقيبة؟",
+          "aAr": "تُصنع الحقائب خلال 40 يوم عمل لأنها تُقص وتُخاط يدوياً بالكامل."
+        }
+      ]
     },
     {
       "slug": "gifts",
       "en": "Gifts",
-      "ar": "الهدايا"
+      "ar": "الهدايا",
+      "titleEn": "Personalised Luxury Gifts – Kufic Calligraphy, Walnut & Mother-of-Pearl",
+      "titleAr": "هدايا فاخرة بالاسم — خط كوفي، خشب الجوز والصدف",
+      "h1En": "Gifts & Personalised Pieces",
+      "h1Ar": "الهدايا والقطع المخصصة",
+      "metaEn": "Personalised keychains and car ornaments with Kufic calligraphy in mother-of-pearl, plus leather and pearl-inlay vases. Unique handmade gifts from Dubai.",
+      "metaAr": "تعليقات مفاتيح وتعليقات سيارة بالاسم بالخط الكوفي المطعّم بالصدف، ومزهريات فاخرة من الجلد والصدف — هدايا يدوية فريدة من دبي.",
+      "introEn": "Some gifts carry a name. Our keychains and car ornaments set Kufic calligraphy in mother-of-pearl against walnut wood, and can be personalised with a name, a date or a phrase. Alongside them, our leather and pearl-inlay vase brings the same craft into the home. Thoughtful choices for Eid, graduations, weddings and the people who are hard to buy for.",
+      "introAr": "بعض الهدايا تحمل اسماً. تعليقات المفاتيح وتعليقات السيارة لدينا ترسم الخط الكوفي بالصدف على خشب الجوز، ويمكن تخصيصها باسم أو تاريخ أو عبارة. وإلى جانبها مزهرية الجلد المطعّمة بالصدف التي تُدخل نفس الحرفة إلى البيت. خيارات مدروسة للعيد والتخرج والأعراس، ولمن يصعب اختيار هدية له.",
+      "faq": [
+        {
+          "qEn": "What can be written on a personalised keychain or car ornament?",
+          "aEn": "A name, initials, a short phrase or a meaningful word, laid out in Kufic calligraphy and inlaid in mother-of-pearl. Send us the text on WhatsApp and we will confirm the design before making it.",
+          "qAr": "ماذا يمكن أن يُكتب على تعليقة المفاتيح أو تعليقة السيارة؟",
+          "aAr": "اسم، أو أحرف أولى، أو عبارة قصيرة، أو كلمة ذات معنى، مصممة بالخط الكوفي ومطعّمة بالصدف. أرسل لنا النص عبر واتساب وسنؤكد التصميم قبل التنفيذ."
+        }
+      ]
     }
   ],
   "products": [
@@ -84,7 +182,8 @@
         "يمكن استخدامها للمجلس أو صالة الاستقبال أو المكاتب",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": true
+      "hasImg": true,
+      "price": null
     },
     {
       "slug": "luxury-serving-tray-walnut-mother-of-pearl",
@@ -110,7 +209,8 @@
         "يمكن استخدامها للمكسرات أو الحلويات",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": true
+      "hasImg": true,
+      "price": null
     },
     {
       "slug": "luxury-tissue-box-walnut-leather-mother-of-pearl",
@@ -140,7 +240,8 @@
         "يمكن استخدامه للمكتب أو صالة الاستقبال أو صالون المنزل",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": true
+      "hasImg": true,
+      "price": null
     },
     {
       "slug": "luxury-personal-tray-walnut-leather-mother-of-pearl",
@@ -170,7 +271,8 @@
         "يمكن استخدامه للمكتب أو المنزل أو هدايا راقية",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "luxury-square-walnut-wood-tea-saucer-with-pearl-inlay",
@@ -193,7 +295,8 @@
         "تصميم أنيق وفاخر",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "luxury-coffee-dish-walnut-mother-of-pearl",
@@ -215,7 +318,8 @@
         "تصميم أنيق وفاخر",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "luxury-espresso-dish-round-walnut-mother-of-pearl",
@@ -237,7 +341,8 @@
         "تصميم أنيق وفاخر",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "luxury-espresso-dish-square-walnut-mother-of-pearl",
@@ -259,7 +364,8 @@
         "تصميم أنيق وفاخر",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "walnut-wood-emerald-leather-coaster-with-mother-of-pearl-inlay",
@@ -282,7 +388,8 @@
         "تصميم أنيق وفاخر",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": true
+      "hasImg": true,
+      "price": null
     },
     {
       "slug": "square-coaster-walnut-leather-mother-of-pearl",
@@ -304,7 +411,8 @@
         "تصميم أنيق وفاخر",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "luxury-triple-candle-tray-walnut-mother-of-pearl",
@@ -330,7 +438,8 @@
         "تصميم أنيق وفاخر",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "luxury-vertical-walnut-tan-leather-tealight-holder",
@@ -359,7 +468,8 @@
         "يمكن استخدامه لتصميم المنازل الفاخرة أو المكاتب أو هدايا راقية",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "walnut-mother-of-pearl-executive-candle-base",
@@ -384,7 +494,8 @@
         "تصميم أنيق وفاخر",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "small-luxury-candle-holder-walnut-mother-of-pearl",
@@ -408,7 +519,8 @@
         "تصميم أنيق وفاخر",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "the-apex-walnut-business-card-holder",
@@ -433,7 +545,8 @@
         "تصميم مكتبي أنيق وفاخر",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "the-solid-walnut-executive-pen-base",
@@ -460,7 +573,8 @@
         "يستخدم للمكاتب الإدارية أو مكاتب الكتّاب أو هدية أصيلة راقية",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "luxury-phone-stand-walnut-mother-of-pearl",
@@ -490,7 +604,8 @@
         "يمكن استخدامه للمكتب، أثناء العمل أو الدراسة، مشاهدة محتوى أو مكالمات فيديو براحة تامة",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": true
+      "hasImg": true,
+      "price": null
     },
     {
       "slug": "handcrafted-walnut-wood-cigar-ashtray-with-mother-of-pearl-inlay",
@@ -517,7 +632,8 @@
         "يمكن استخدامه للمكتب أو المنزل، هدية راقية أو ديكور",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "luxury-croc-embossed-leather-handbag-with-walnut-pearl-handle",
@@ -551,7 +667,8 @@
         "حجرة واحدة مع جيب داخلي",
         "تتضمّن حقيبة الغبار"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "luxury-emerald-leather-handbag-walnut-pearl-handle",
@@ -584,7 +701,8 @@
         "مقصورة واحدة مع جيب داخلي",
         "تتضمن حقيبة الغبار"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "luxury-emerald-green-leather-pearl-inlay-flower-vase",
@@ -613,7 +731,8 @@
         "يمكن استخدامه لتصميم المنازل الفاخرة أو المكاتب أو هدايا الشركات كمزهرية أو قطعة ديكور",
         "يحمل بصمة حِرَفية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "price": null
     },
     {
       "slug": "handcrafted-walnut-wood-leather-keychain-with-kufic-inlay",
@@ -647,7 +766,8 @@
         "يمكن تخصيصها حسب الطلب (عبارات أو أسماء)",
         "لمسة حرفية تعكس هوية مهنّا"
       ],
-      "hasImg": true
+      "hasImg": true,
+      "price": null
     },
     {
       "slug": "luxury-car-hanging-ornament-walnut-wood-with-mother-of-pearl-inlay",
@@ -679,7 +799,11 @@
         "يمكن تخصيصها حسب الطلب",
         "لمسة حرفية تعكس هوية مهنّا"
       ],
-      "hasImg": false
+      "hasImg": false,
+      "gallery": [
+        "product-car-hanging (2).jpg"
+      ],
+      "price": null
     }
   ],
   "faq": [
@@ -730,6 +854,220 @@
       "aAr": "مهنّا كرافت مقرّها دبي، الإمارات العربية المتحدة. الطلبات والاستفسارات تتم عبر واتساب مباشرة.",
       "qEn": "Where is Muhanna Craft based?",
       "aEn": "Muhanna Craft is based in Dubai, United Arab Emirates. Orders and enquiries are handled directly over WhatsApp."
+    }
+  ],
+  "pages": [
+    {
+      "slug": "about",
+      "img": "about.jpg",
+      "titleEn": "About Muhanna Craft – A Family Craft Since 1971",
+      "titleAr": "عن مهنّا كرافت — حرفة عائلية منذ 1971",
+      "h1En": "A Family Craft Since 1971",
+      "h1Ar": "حرفة عائلية منذ 1971",
+      "metaEn": "The story of Muhanna Craft: from a leather workshop in Damascus in 1971 to a Dubai atelier handcrafting walnut wood, leather and mother-of-pearl pieces.",
+      "metaAr": "قصة مهنّا كرافت: من ورشة جلود في دمشق عام 1971 إلى مشغل في دبي يصنع يدوياً قطعاً من خشب الجوز والجلد والصدف.",
+      "sections": [
+        {
+          "hEn": "Where it began",
+          "hAr": "من أين بدأنا",
+          "story": true
+        },
+        {
+          "hEn": "How a piece is made",
+          "hAr": "كيف تُصنع القطعة",
+          "pEn": [
+            "Each piece starts as a block of walnut wood, selected for its grain and shaped by hand. Channels are cut into the surface and filled with hand-cut pieces of natural mother-of-pearl, which are set, levelled and polished until shell and wood read as one surface.",
+            "Where a design calls for it, natural leather with a crocodile pattern is cut, fitted and finished by hand. Nothing is mass-produced: every order is made for the person who placed it, which is why no two pieces are ever exactly alike."
+          ],
+          "pAr": [
+            "تبدأ كل قطعة بكتلة من خشب الجوز تُنتقى لجمال عروقها وتُشكّل يدوياً. تُحفر مجارٍ في السطح وتُملأ بقطع من الصدف الطبيعي المقصوص يدوياً، ثم تُثبّت وتُسوّى وتُلمّع حتى يصبح الصدف والخشب سطحاً واحداً.",
+            "وحين يتطلب التصميم ذلك، يُقص الجلد الطبيعي بنقشة التمساح ويُركّب ويُشطّب يدوياً. لا شيء يُصنع بالجملة: كل طلب يُصنع لصاحبه، ولهذا لا تتطابق قطعتان أبداً."
+          ]
+        },
+        {
+          "hEn": "Why made to order",
+          "hAr": "لماذا نصنع عند الطلب",
+          "pEn": [
+            "Making to order lets us give every piece the time it needs, and lets you personalise names, phrases and quantities. Most pieces ship within 7 working days; handbags, which are stitched entirely by hand, within 40 working days."
+          ],
+          "pAr": [
+            "الصناعة عند الطلب تمنح كل قطعة الوقت الذي تحتاجه، وتتيح لك تخصيص الأسماء والعبارات والكميات. تُشحن معظم القطع خلال 7 أيام عمل، أما الحقائب المخيطة يدوياً بالكامل فخلال 40 يوم عمل."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mother-of-pearl-gifts",
+      "img": "product-car-hanging.jpg",
+      "titleEn": "Mother-of-Pearl Gifts in Dubai – Handcrafted Walnut & Pearl Inlay",
+      "titleAr": "هدايا الصدف في دبي — تطعيم الصدف على خشب الجوز يدوياً",
+      "h1En": "Mother-of-Pearl Inlay Gifts",
+      "h1Ar": "هدايا مطعّمة بالصدف",
+      "metaEn": "A guide to mother-of-pearl inlay: what it is, how it is set into walnut wood, how to care for it — and handcrafted mother-of-pearl gifts made to order in Dubai.",
+      "metaAr": "دليل تطعيم الصدف: ما هو، وكيف يُطعّم في خشب الجوز، وكيف تعتني به — مع هدايا مطعّمة بالصدف مصنوعة يدوياً عند الطلب في دبي.",
+      "related": "all",
+      "sections": [
+        {
+          "hEn": "What is mother-of-pearl?",
+          "hAr": "ما هو الصدف؟",
+          "pEn": [
+            "Mother-of-pearl (nacre) is the iridescent inner layer of certain shells — the same material that forms pearls. Cut into thin pieces and polished, it shifts colour as the light moves: silver, cream, soft pink and green. In the Gulf, where pearling shaped history, it carries a meaning that few materials do."
+          ],
+          "pAr": [
+            "الصدف (عِرق اللؤلؤ) هو الطبقة الداخلية اللامعة في بعض الأصداف البحرية، وهي نفس المادة التي يتكوّن منها اللؤلؤ. عندما يُقص إلى قطع رقيقة ويُلمّع، يتغير لونه مع حركة الضوء بين الفضي والكريمي والوردي والأخضر الناعم. وفي الخليج، حيث صنع الغوص على اللؤلؤ جزءاً من التاريخ، يحمل الصدف معنى لا تحمله خامات كثيرة."
+          ]
+        },
+        {
+          "hEn": "What is mother-of-pearl inlay?",
+          "hAr": "ما هو تطعيم الصدف؟",
+          "pEn": [
+            "Inlay is the craft of setting one material into another so the surface stays flat. At Muhanna Craft, channels are cut into walnut wood and filled by hand with pieces of mother-of-pearl, then levelled and polished. The contrast of dark walnut and luminous shell is the signature of every piece we make."
+          ],
+          "pAr": [
+            "التطعيم هو حرفة تثبيت خامة داخل أخرى بحيث يبقى السطح مستوياً. في مهنّا كرافت تُحفر مجارٍ في خشب الجوز وتُملأ يدوياً بقطع الصدف، ثم تُسوّى وتُلمّع. التباين بين خشب الجوز الداكن والصدف المضيء هو بصمة كل قطعة نصنعها."
+          ]
+        },
+        {
+          "hEn": "Why it makes a meaningful gift",
+          "hAr": "لماذا هو هدية ذات معنى",
+          "pEn": [
+            "A mother-of-pearl piece is handmade, used every day and lasts for years — the opposite of a disposable gift. It suits Ramadan and Eid, weddings, a new home, corporate gifting and visitors who want something genuinely from the region. Keychains and car ornaments can also carry a name in Kufic calligraphy."
+          ],
+          "pAr": [
+            "القطعة المطعّمة بالصدف مصنوعة يدوياً، وتُستخدم كل يوم، وتدوم لسنوات — عكس الهدية العابرة. تناسب رمضان والعيد والأعراس والبيت الجديد وهدايا الشركات، والزوار الذين يبحثون عن شيء أصيل من المنطقة. ويمكن أيضاً أن تحمل تعليقات المفاتيح والسيارة اسماً بالخط الكوفي."
+          ]
+        },
+        {
+          "hEn": "Caring for mother-of-pearl and walnut",
+          "hAr": "العناية بالصدف وخشب الجوز",
+          "pEn": [
+            "Wipe with a soft, dry cloth. Avoid excess water, chemical cleaners and long periods of direct sunlight; this keeps the shell lustrous and the walnut its warm colour."
+          ],
+          "pAr": [
+            "امسح القطعة بقطعة قماش ناعمة وجافة. تجنّب الماء الغزير والمنظفات الكيميائية وأشعة الشمس المباشرة لفترات طويلة، فهذا يحافظ على لمعة الصدف ولون خشب الجوز الدافئ."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "corporate-gifts",
+      "img": "product-card-holder.jpg",
+      "titleEn": "Luxury Corporate Gifts in Dubai & UAE – Handmade Walnut & Mother-of-Pearl",
+      "titleAr": "هدايا شركات فاخرة في دبي والإمارات — مصنوعة يدوياً من خشب الجوز والصدف",
+      "h1En": "Luxury Corporate Gifts",
+      "h1Ar": "هدايا الشركات الفاخرة",
+      "metaEn": "Handcrafted corporate gifts for clients and teams in the UAE and GCC: walnut and mother-of-pearl desk pieces, hospitality sets and personalised gifts.",
+      "metaAr": "هدايا شركات مصنوعة يدوياً للعملاء والشركاء وفرق العمل في الإمارات والخليج: إكسسوارات مكتب وأطقم ضيافة وقطع مخصصة من خشب الجوز والصدف، تُصنع عند الطلب في دبي.",
+      "related": [
+        "business",
+        "hospitality"
+      ],
+      "sections": [
+        {
+          "hEn": "Gifts that stay on the desk",
+          "hAr": "هدايا تبقى على المكتب",
+          "pEn": [
+            "In Gulf business culture a gift is a statement about the relationship. A handcrafted walnut card holder, pen base or phone stand inlaid with mother-of-pearl is used every day, so the gesture is remembered long after the occasion."
+          ],
+          "pAr": [
+            "في ثقافة الأعمال الخليجية، الهدية رسالة عن العلاقة. حامل بطاقات أو قاعدة قلم أو حامل هاتف من خشب الجوز المطعّم بالصدف يُستخدم كل يوم، فتبقى اللفتة في الذاكرة بعد انتهاء المناسبة."
+          ]
+        },
+        {
+          "hEn": "Occasions",
+          "hAr": "المناسبات",
+          "listEn": [
+            "Ramadan and Eid gifting for clients and partners",
+            "UAE National Day and year-end appreciation",
+            "Board, VIP and government delegation gifts",
+            "Employee milestones, promotions and retirements",
+            "Hotel, majlis and office opening pieces"
+          ],
+          "listAr": [
+            "هدايا رمضان والعيد للعملاء والشركاء",
+            "اليوم الوطني الإماراتي وتقدير نهاية العام",
+            "هدايا مجالس الإدارة وكبار الشخصيات والوفود الحكومية",
+            "مناسبات الموظفين: الترقيات والتقاعد والإنجازات",
+            "قطع افتتاح الفنادق والمجالس والمكاتب"
+          ]
+        },
+        {
+          "hEn": "How corporate orders work",
+          "hAr": "كيف تتم طلبات الشركات",
+          "pEn": [
+            "Tell us the pieces, quantities and date on WhatsApp. We confirm materials, any personalisation and the production timeline, then make every piece by hand. Because each order is handmade, larger quantities need more lead time — the earlier you write, the more we can offer."
+          ],
+          "pAr": [
+            "أخبرنا عبر واتساب بالقطع والكميات والموعد. نؤكد الخامات وأي تخصيص والجدول الزمني للتنفيذ، ثم نصنع كل قطعة يدوياً. ولأن كل طلب يُصنع يدوياً، تحتاج الكميات الكبيرة وقتاً أطول — كلما تواصلت مبكراً، استطعنا أن نقدم أكثر."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gift-guide",
+      "img": "product-6.jpg",
+      "titleEn": "Luxury Gift Ideas for Ramadan, Eid, Weddings & Him – Handmade in Dubai",
+      "titleAr": "أفكار هدايا فاخرة لرمضان والعيد والأعراس والرجال — صناعة يدوية في دبي",
+      "h1En": "Gift Guide",
+      "h1Ar": "دليل الهدايا",
+      "metaEn": "Handmade luxury gift ideas by occasion — Ramadan, Eid, weddings, housewarming, gifts for him and for her — in walnut wood, leather and mother-of-pearl from Dubai.",
+      "metaAr": "أفكار هدايا فاخرة مصنوعة يدوياً حسب المناسبة — رمضان، العيد، الأعراس، البيت الجديد، هدايا للرجل وللمرأة — من خشب الجوز والجلد والصدف من دبي.",
+      "occasions": [
+        {
+          "hEn": "Ramadan & Eid gifts",
+          "hAr": "هدايا رمضان والعيد",
+          "pEn": "For gatherings around iftar and Eid visits, hospitality pieces are used the moment guests arrive.",
+          "pAr": "لتجمعات الإفطار وزيارات العيد، قطع الضيافة تُستخدم لحظة وصول الضيوف.",
+          "slugs": [
+            "luxury-walnut-textured-leather-incense-burner-mabkhara",
+            "luxury-serving-tray-walnut-mother-of-pearl",
+            "luxury-coffee-dish-walnut-mother-of-pearl"
+          ]
+        },
+        {
+          "hEn": "Gifts for him",
+          "hAr": "هدايا للرجل",
+          "pEn": "Desk and everyday pieces for the man who has everything — card holder, pen base, phone stand and a personalised keychain.",
+          "pAr": "قطع مكتبية ويومية للرجل الذي يملك كل شيء — حامل بطاقات، قاعدة قلم، حامل هاتف وتعليقة مفاتيح بالاسم.",
+          "slugs": [
+            "the-apex-walnut-business-card-holder",
+            "luxury-phone-stand-walnut-mother-of-pearl",
+            "handcrafted-walnut-wood-leather-keychain-with-kufic-inlay"
+          ]
+        },
+        {
+          "hEn": "Gifts for her",
+          "hAr": "هدايا للمرأة",
+          "pEn": "Handbags with a walnut and mother-of-pearl handle, a leather vase and candlelight pieces for the home.",
+          "pAr": "حقائب يد بمقبض من خشب الجوز والصدف، مزهرية جلدية وقطع شموع للبيت.",
+          "slugs": [
+            "luxury-croc-embossed-leather-handbag-with-walnut-pearl-handle",
+            "luxury-emerald-green-leather-pearl-inlay-flower-vase",
+            "luxury-triple-candle-tray-walnut-mother-of-pearl"
+          ]
+        },
+        {
+          "hEn": "Weddings & new homes",
+          "hAr": "الأعراس والبيت الجديد",
+          "pEn": "Pieces a couple will use for years: a tissue box, coasters and candle holders in matching materials.",
+          "pAr": "قطع يستخدمها العروسان لسنوات: علبة مناديل وكوسترات وحوامل شموع بخامات متناسقة.",
+          "slugs": [
+            "luxury-tissue-box-walnut-leather-mother-of-pearl",
+            "walnut-wood-emerald-leather-coaster-with-mother-of-pearl-inlay",
+            "luxury-vertical-walnut-tan-leather-tealight-holder"
+          ]
+        },
+        {
+          "hEn": "Personalised gifts",
+          "hAr": "هدايا بالاسم",
+          "pEn": "A name, initials or a phrase in Kufic calligraphy, inlaid in mother-of-pearl.",
+          "pAr": "اسم أو أحرف أولى أو عبارة بالخط الكوفي، مطعّمة بالصدف.",
+          "slugs": [
+            "luxury-car-hanging-ornament-walnut-wood-with-mother-of-pearl-inlay",
+            "handcrafted-walnut-wood-leather-keychain-with-kufic-inlay"
+          ]
+        }
+      ]
     }
   ]
 }

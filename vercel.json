@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
     {
@@ -244,52 +245,62 @@
     },
     {
       "source": "/collections/hospitality",
-      "destination": "/#collection",
+      "destination": "/c/hospitality",
       "permanent": true
     },
     {
       "source": "/en/collections/hospitality",
-      "destination": "/en#collection",
+      "destination": "/en/c/hospitality",
       "permanent": true
     },
     {
       "source": "/collections/candles",
-      "destination": "/#collection",
+      "destination": "/c/candles",
       "permanent": true
     },
     {
       "source": "/en/collections/candles",
-      "destination": "/en#collection",
+      "destination": "/en/c/candles",
       "permanent": true
     },
     {
       "source": "/collections/business",
-      "destination": "/#collection",
+      "destination": "/c/business",
       "permanent": true
     },
     {
       "source": "/en/collections/business",
-      "destination": "/en#collection",
+      "destination": "/en/c/business",
       "permanent": true
     },
     {
       "source": "/collections/bags",
-      "destination": "/#collection",
+      "destination": "/c/bags",
       "permanent": true
     },
     {
       "source": "/en/collections/bags",
-      "destination": "/en#collection",
+      "destination": "/en/c/bags",
       "permanent": true
     },
     {
       "source": "/collections/gifts",
-      "destination": "/#collection",
+      "destination": "/c/gifts",
       "permanent": true
     },
     {
       "source": "/en/collections/gifts",
-      "destination": "/en#collection",
+      "destination": "/en/c/gifts",
+      "permanent": true
+    },
+    {
+      "source": "/collections/buisness",
+      "destination": "/c/business",
+      "permanent": true
+    },
+    {
+      "source": "/en/collections/buisness",
+      "destination": "/en/c/business",
       "permanent": true
     },
     {
@@ -313,48 +324,58 @@
       "permanent": true
     },
     {
-      "source": "/collections/buisness",
-      "destination": "/#collection",
-      "permanent": true
-    },
-    {
-      "source": "/en/collections/buisness",
-      "destination": "/en#collection",
-      "permanent": true
-    },
-    {
       "source": "/vip-collection",
       "destination": "/#collection",
       "permanent": true
     },
     {
       "source": "/pages/our-story",
-      "destination": "/#story",
+      "destination": "/about",
       "permanent": true
     },
     {
       "source": "/en/pages/our-story",
-      "destination": "/en#story",
+      "destination": "/en/about",
       "permanent": true
     },
     {
       "source": "/pages/about",
-      "destination": "/#story",
+      "destination": "/about",
       "permanent": true
     },
     {
       "source": "/en/pages/about",
-      "destination": "/en#story",
+      "destination": "/en/about",
       "permanent": true
     },
     {
       "source": "/pages/about-us",
-      "destination": "/#story",
+      "destination": "/about",
       "permanent": true
     },
     {
       "source": "/en/pages/about-us",
-      "destination": "/en#story",
+      "destination": "/en/about",
+      "permanent": true
+    },
+    {
+      "source": "/pages/materials",
+      "destination": "/mother-of-pearl-gifts",
+      "permanent": true
+    },
+    {
+      "source": "/en/pages/materials",
+      "destination": "/en/mother-of-pearl-gifts",
+      "permanent": true
+    },
+    {
+      "source": "/pages/corporate-gifts",
+      "destination": "/corporate-gifts",
+      "permanent": true
+    },
+    {
+      "source": "/en/pages/corporate-gifts",
+      "destination": "/en/corporate-gifts",
       "permanent": true
     },
     {
@@ -375,16 +396,6 @@
     {
       "source": "/en/pages/contact-us",
       "destination": "/en#contact",
-      "permanent": true
-    },
-    {
-      "source": "/pages/materials",
-      "destination": "/#materials",
-      "permanent": true
-    },
-    {
-      "source": "/en/pages/materials",
-      "destination": "/en#materials",
       "permanent": true
     },
     {
@@ -419,22 +430,22 @@
     },
     {
       "source": "/en/pages/:handle*",
-      "destination": "/en#story",
+      "destination": "/en/about",
       "permanent": true
     },
     {
       "source": "/pages/:handle*",
-      "destination": "/#story",
+      "destination": "/about",
       "permanent": true
     },
     {
       "source": "/en/blogs/:path*",
-      "destination": "/en#story",
+      "destination": "/en/gift-guide",
       "permanent": true
     },
     {
       "source": "/blogs/:path*",
-      "destination": "/#story",
+      "destination": "/gift-guide",
       "permanent": true
     },
     {
@@ -563,13 +574,38 @@
       "permanent": true
     },
     {
+      "source": "/sitemap_blogs_1.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
       "source": "/ar",
       "destination": "/",
       "permanent": true
     },
     {
       "source": "/ar/:path*",
-      "destination": "/",
+      "destination": "/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/c",
+      "destination": "/en#collection",
+      "permanent": true
+    },
+    {
+      "source": "/c",
+      "destination": "/#collection",
+      "permanent": true
+    },
+    {
+      "source": "/en/p",
+      "destination": "/en#collection",
+      "permanent": true
+    },
+    {
+      "source": "/p",
+      "destination": "/#collection",
       "permanent": true
     }
   ],
