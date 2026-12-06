@@ -84,26 +84,6 @@
       "permanent": true
     },
     {
-      "source": "/products/walnut-mother-of-pearl-executive-candle-base",
-      "destination": "/p/walnut-mother-of-pearl-executive-candle-base",
-      "permanent": true
-    },
-    {
-      "source": "/en/products/walnut-mother-of-pearl-executive-candle-base",
-      "destination": "/en/p/walnut-mother-of-pearl-executive-candle-base",
-      "permanent": true
-    },
-    {
-      "source": "/collections/:c/products/walnut-mother-of-pearl-executive-candle-base",
-      "destination": "/p/walnut-mother-of-pearl-executive-candle-base",
-      "permanent": true
-    },
-    {
-      "source": "/en/collections/:c/products/walnut-mother-of-pearl-executive-candle-base",
-      "destination": "/en/p/walnut-mother-of-pearl-executive-candle-base",
-      "permanent": true
-    },
-    {
       "source": "/products/the-apex-walnut-business-card-holder",
       "destination": "/p/the-apex-walnut-business-card-holder",
       "permanent": true
@@ -121,26 +101,6 @@
     {
       "source": "/en/collections/:c/products/the-apex-walnut-business-card-holder",
       "destination": "/en/p/the-apex-walnut-business-card-holder",
-      "permanent": true
-    },
-    {
-      "source": "/products/the-solid-walnut-executive-pen-base",
-      "destination": "/p/the-solid-walnut-executive-pen-base",
-      "permanent": true
-    },
-    {
-      "source": "/en/products/the-solid-walnut-executive-pen-base",
-      "destination": "/en/p/the-solid-walnut-executive-pen-base",
-      "permanent": true
-    },
-    {
-      "source": "/collections/:c/products/the-solid-walnut-executive-pen-base",
-      "destination": "/p/the-solid-walnut-executive-pen-base",
-      "permanent": true
-    },
-    {
-      "source": "/en/collections/:c/products/the-solid-walnut-executive-pen-base",
-      "destination": "/en/p/the-solid-walnut-executive-pen-base",
       "permanent": true
     },
     {
@@ -241,6 +201,86 @@
     {
       "source": "/en/collections/:c/products/luxury-car-hanging-ornament-walnut-wood-with-mother-of-pearl-inlay",
       "destination": "/en/p/luxury-car-hanging-ornament-walnut-wood-with-mother-of-pearl-inlay",
+      "permanent": true
+    },
+    {
+      "source": "/p/walnut-mother-of-pearl-executive-candle-base",
+      "destination": "/c/candles",
+      "permanent": true
+    },
+    {
+      "source": "/en/p/walnut-mother-of-pearl-executive-candle-base",
+      "destination": "/en/c/candles",
+      "permanent": true
+    },
+    {
+      "source": "/products/walnut-mother-of-pearl-executive-candle-base",
+      "destination": "/c/candles",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/walnut-mother-of-pearl-executive-candle-base",
+      "destination": "/en/c/candles",
+      "permanent": true
+    },
+    {
+      "source": "/collections/:c/products/walnut-mother-of-pearl-executive-candle-base",
+      "destination": "/c/candles",
+      "permanent": true
+    },
+    {
+      "source": "/en/collections/:c/products/walnut-mother-of-pearl-executive-candle-base",
+      "destination": "/en/c/candles",
+      "permanent": true
+    },
+    {
+      "source": "/p/small-luxury-candle-holder-walnut-mother-of-pearl",
+      "destination": "/c/candles",
+      "permanent": true
+    },
+    {
+      "source": "/en/p/small-luxury-candle-holder-walnut-mother-of-pearl",
+      "destination": "/en/c/candles",
+      "permanent": true
+    },
+    {
+      "source": "/p/the-solid-walnut-executive-pen-base",
+      "destination": "/c/business",
+      "permanent": true
+    },
+    {
+      "source": "/en/p/the-solid-walnut-executive-pen-base",
+      "destination": "/en/c/business",
+      "permanent": true
+    },
+    {
+      "source": "/products/the-solid-walnut-executive-pen-base",
+      "destination": "/c/business",
+      "permanent": true
+    },
+    {
+      "source": "/en/products/the-solid-walnut-executive-pen-base",
+      "destination": "/en/c/business",
+      "permanent": true
+    },
+    {
+      "source": "/collections/:c/products/the-solid-walnut-executive-pen-base",
+      "destination": "/c/business",
+      "permanent": true
+    },
+    {
+      "source": "/en/collections/:c/products/the-solid-walnut-executive-pen-base",
+      "destination": "/en/c/business",
+      "permanent": true
+    },
+    {
+      "source": "/p/luxury-emerald-leather-handbag-walnut-pearl-handle",
+      "destination": "/c/bags",
+      "permanent": true
+    },
+    {
+      "source": "/en/p/luxury-emerald-leather-handbag-walnut-pearl-handle",
+      "destination": "/en/c/bags",
       "permanent": true
     },
     {

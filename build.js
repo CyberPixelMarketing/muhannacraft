@@ -96,6 +96,10 @@ const home = lang => lang === 'ar' ? '/' : '/en';
 const cat = s => D.categories.find(c => c.slug === s);
 const page = s => D.pages.find(g => g.slug === s);
 const bySlug = s => D.products.find(p => p.slug === s);
+// Products without a photo (or with "hidden": true) are left off the site until a photo is added.
+// المنتجات بدون صورة تُخفى تلقائياً حتى تُضاف صورتها.
+const HIDDEN = D.products.filter(p => p.hidden || !imgFiles(p.img));
+D.products = D.products.filter(p => !HIDDEN.includes(p));
 const withPhotoFirst = list => [...list.filter(p => imgFiles(p.img)), ...list.filter(p => !imgFiles(p.img))];
 
 const metaDesc = (p, lang) => {
@@ -1037,6 +1041,15 @@ function buildVercel() {
     add(`/collections/:c/products/${p.oldSlug}`, purl(p, 'ar'));
     add(`/en/collections/:c/products/${p.oldSlug}`, purl(p, 'en'));
   }
+  // 1b. Hidden products (no photo yet) -> their category page
+  for (const p of HIDDEN) {
+    const c = cat(p.cat);
+    add(`/p/${p.slug}`, curl(c, 'ar')); add(`/en/p/${p.slug}`, curl(c, 'en'));
+    if (p.oldSlug) {
+      add(`/products/${p.oldSlug}`, curl(c, 'ar')); add(`/en/products/${p.oldSlug}`, curl(c, 'en'));
+      add(`/collections/:c/products/${p.oldSlug}`, curl(c, 'ar')); add(`/en/collections/:c/products/${p.oldSlug}`, curl(c, 'en'));
+    }
+  }
   // 2. Old collection URLs -> the new category pages
   for (const c of D.categories) {
     add(`/collections/${c.slug}`, curl(c, 'ar'));
@@ -1110,5 +1123,5 @@ w('site.webmanifest', buildManifest());
 if (C.indexNowKey) w(`${C.indexNowKey}.txt`, C.indexNowKey);
 
 console.log(`Built ${n} files · ${D.products.length} products × 2 languages`);
-const missing = D.products.filter(p => !imgFiles(p.img)).map(p => p.img);
-if (missing.length) console.log('Missing product photos (placeholder shown):\n  ' + missing.join('\n  '));
+for (const p of HIDDEN) { for (const d of [`p/${p.slug}`, `en/p/${p.slug}`]) fs.rmSync(path.join(__dirname, d), { recursive: true, force: true }); }
+if (HIDDEN.length) console.log('Hidden until a photo is added:\n  ' + HIDDEN.map(p => p.img + '  (' + p.slug + ')').join('\n  '));

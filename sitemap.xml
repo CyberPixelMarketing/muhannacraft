@@ -67,6 +67,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muhannacraft.com/c/business"/>
     <image:image><image:loc>https://muhannacraft.com/img/product-card-holder.jpg</image:loc></image:image>
     <image:image><image:loc>https://muhannacraft.com/img/product-7.jpg</image:loc></image:image>
+    <image:image><image:loc>https://muhannacraft.com/img/product-ashtray.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://muhannacraft.com/en/c/business</loc>
@@ -77,6 +78,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muhannacraft.com/c/business"/>
     <image:image><image:loc>https://muhannacraft.com/img/product-card-holder.jpg</image:loc></image:image>
     <image:image><image:loc>https://muhannacraft.com/img/product-7.jpg</image:loc></image:image>
+    <image:image><image:loc>https://muhannacraft.com/img/product-ashtray.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://muhannacraft.com/c/bags</loc>
@@ -407,38 +409,6 @@
     <image:image><image:loc>https://muhannacraft.com/img/product-candle-holder.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://muhannacraft.com/p/walnut-mother-of-pearl-executive-candle-base</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://muhannacraft.com/p/walnut-mother-of-pearl-executive-candle-base"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://muhannacraft.com/en/p/walnut-mother-of-pearl-executive-candle-base"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://muhannacraft.com/p/walnut-mother-of-pearl-executive-candle-base"/>
-  </url>
-  <url>
-    <loc>https://muhannacraft.com/en/p/walnut-mother-of-pearl-executive-candle-base</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://muhannacraft.com/p/walnut-mother-of-pearl-executive-candle-base"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://muhannacraft.com/en/p/walnut-mother-of-pearl-executive-candle-base"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://muhannacraft.com/p/walnut-mother-of-pearl-executive-candle-base"/>
-  </url>
-  <url>
-    <loc>https://muhannacraft.com/p/small-luxury-candle-holder-walnut-mother-of-pearl</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://muhannacraft.com/p/small-luxury-candle-holder-walnut-mother-of-pearl"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://muhannacraft.com/en/p/small-luxury-candle-holder-walnut-mother-of-pearl"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://muhannacraft.com/p/small-luxury-candle-holder-walnut-mother-of-pearl"/>
-  </url>
-  <url>
-    <loc>https://muhannacraft.com/en/p/small-luxury-candle-holder-walnut-mother-of-pearl</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://muhannacraft.com/p/small-luxury-candle-holder-walnut-mother-of-pearl"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://muhannacraft.com/en/p/small-luxury-candle-holder-walnut-mother-of-pearl"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://muhannacraft.com/p/small-luxury-candle-holder-walnut-mother-of-pearl"/>
-  </url>
-  <url>
     <loc>https://muhannacraft.com/p/the-apex-walnut-business-card-holder</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
@@ -455,22 +425,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://muhannacraft.com/en/p/the-apex-walnut-business-card-holder"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muhannacraft.com/p/the-apex-walnut-business-card-holder"/>
     <image:image><image:loc>https://muhannacraft.com/img/product-card-holder.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://muhannacraft.com/p/the-solid-walnut-executive-pen-base</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://muhannacraft.com/p/the-solid-walnut-executive-pen-base"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://muhannacraft.com/en/p/the-solid-walnut-executive-pen-base"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://muhannacraft.com/p/the-solid-walnut-executive-pen-base"/>
-  </url>
-  <url>
-    <loc>https://muhannacraft.com/en/p/the-solid-walnut-executive-pen-base</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://muhannacraft.com/p/the-solid-walnut-executive-pen-base"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://muhannacraft.com/en/p/the-solid-walnut-executive-pen-base"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://muhannacraft.com/p/the-solid-walnut-executive-pen-base"/>
   </url>
   <url>
     <loc>https://muhannacraft.com/p/luxury-phone-stand-walnut-mother-of-pearl</loc>
@@ -525,22 +479,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://muhannacraft.com/en/p/luxury-croc-embossed-leather-handbag-with-walnut-pearl-handle"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muhannacraft.com/p/luxury-croc-embossed-leather-handbag-with-walnut-pearl-handle"/>
     <image:image><image:loc>https://muhannacraft.com/img/product-handbag-grey.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://muhannacraft.com/p/luxury-emerald-leather-handbag-walnut-pearl-handle</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://muhannacraft.com/p/luxury-emerald-leather-handbag-walnut-pearl-handle"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://muhannacraft.com/en/p/luxury-emerald-leather-handbag-walnut-pearl-handle"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://muhannacraft.com/p/luxury-emerald-leather-handbag-walnut-pearl-handle"/>
-  </url>
-  <url>
-    <loc>https://muhannacraft.com/en/p/luxury-emerald-leather-handbag-walnut-pearl-handle</loc>
-    <lastmod>2026-12-06</lastmod>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://muhannacraft.com/p/luxury-emerald-leather-handbag-walnut-pearl-handle"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://muhannacraft.com/en/p/luxury-emerald-leather-handbag-walnut-pearl-handle"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://muhannacraft.com/p/luxury-emerald-leather-handbag-walnut-pearl-handle"/>
   </url>
   <url>
     <loc>https://muhannacraft.com/p/luxury-emerald-green-leather-pearl-inlay-flower-vase</loc>
