@@ -1180,6 +1180,7 @@ document.getElementById('go').onclick=load;if(k.value)load();
 }
 
 /* ---------- Google Merchant Center product feeds ---------- */
+const shortId = s => 'MC-' + require('crypto').createHash('sha1').update(s).digest('hex').slice(0, 8).toUpperCase();
 function buildFeed(lang) {
   const isAr = lang === 'ar';
   const x = v => esc(String(v));
@@ -1187,8 +1188,8 @@ function buildFeed(lang) {
     bags: 'Apparel & Accessories > Handbags, Wallets & Cases > Handbags', gifts: 'Home & Garden > Decor' };
   const items = D.products.filter(p => p.price && imgFiles(p.img)).flatMap(p => {
     const c = cat(p.cat), imgs = [p.img, ...(p.gallery || [])].filter(n => imgFiles(n));
-    const vars = p.variants ? p.variants.map(v => ({ id: `${p.slug}-${v.id}`, price: v.price, link: ORIGIN + purl(p, lang) + '?size=' + v.id, size: isAr ? v.ar : v.en, group: p.slug }))
-      : [{ id: p.slug, price: p.price, link: ORIGIN + purl(p, lang) }];
+    const vars = p.variants ? p.variants.map(v => ({ id: `${shortId(p.slug)}-${v.id.toUpperCase()}`, price: v.price, link: ORIGIN + purl(p, lang) + '?size=' + v.id, size: isAr ? v.ar : v.en, group: shortId(p.slug) }))
+      : [{ id: shortId(p.slug), price: p.price, link: ORIGIN + purl(p, lang) }];
     return vars.map(v => `  <item>
     <g:id>${x((isAr ? 'ar-' : 'en-') + v.id)}</g:id>
     <g:title>${x(nm(p, lang) + (v.size ? ' — ' + v.size : ''))}</g:title>
