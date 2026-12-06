@@ -534,7 +534,7 @@ function header(lang, { active = '', altHref, solid = false } = {}) {
   const brand = esc(isAr ? C.brandAr : C.brand);
   return `<body dir="${isAr ? 'rtl' : 'ltr'}">
 <a class="sr" href="#main">${isAr ? 'تخطَّ إلى المحتوى' : 'Skip to content'}</a>
-<header class="site${solid ? ' solid' : ''}" id="hd">
+<header class="site${solid ? ' solid' : ''}" id="hd" dir="ltr">
 <div class="util"><div class="wrap">
 <a href="${altHref}" hreflang="${other}" lang="${other}">${I.globe(14)} ${other === 'ar' ? 'العربية' : 'English'}</a>
 <div class="r"><span class="hide">${esc(t.utilShip)}</span>
