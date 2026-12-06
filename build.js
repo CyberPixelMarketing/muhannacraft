@@ -34,6 +34,7 @@ const fs = require('fs');
 const path = require('path');
 
 const D = JSON.parse(fs.readFileSync(path.join(__dirname, 'products.json'), 'utf8'));
+const J = fs.existsSync(path.join(__dirname, 'journal.json')) ? JSON.parse(fs.readFileSync(path.join(__dirname, 'journal.json'), 'utf8')).articles : [];
 const C = D.config;
 const ORIGIN = C.domain.replace(/\/$/, '');
 
@@ -93,6 +94,7 @@ const purl = (p, lang) => lang === 'ar' ? `/p/${p.slug}` : `/en/p/${p.slug}`;
 const curl = (c, lang) => lang === 'ar' ? `/c/${c.slug}` : `/en/c/${c.slug}`;
 const gurl = (g, lang) => lang === 'ar' ? `/${g.slug}` : `/en/${g.slug}`;
 const home = lang => lang === 'ar' ? '/' : '/en';
+const jurl = (a, lang) => (lang === 'ar' ? '/journal' : '/en/journal') + (a ? '/' + a.slug : '');
 const cat = s => D.categories.find(c => c.slug === s);
 const page = s => D.pages.find(g => g.slug === s);
 const bySlug = s => D.products.find(p => p.slug === s);
@@ -534,7 +536,7 @@ ${ld.map(o => `<script type="application/ld+json">${jsonld(o)}</script>`).join('
 const T = {
   ar: {
     collection: 'المجموعة', story: 'قصتنا', materials: 'الخامات', faq: 'الأسئلة الشائعة', contact: 'تواصل معنا',
-    pearl: 'هدايا الصدف', corporate: 'هدايا الشركات', guide: 'دليل الهدايا',
+    pearl: 'هدايا الصدف', corporate: 'هدايا الشركات', guide: 'دليل الهدايا', journal: 'المدونة', readMore: 'اقرأ المقال', journalLede: 'أفكار هدايا وأدلة عن الحرفة والضيافة من مشغل مهنّا كرافت في دبي.', inArticle: 'القطع المذكورة',
     all: 'الكل', order: 'اطلب عبر واتساب', explore: 'تصفّح المجموعة', back: 'العودة إلى المجموعة', home: 'الرئيسية',
     dims: 'المقاسات', shipping: 'الشحن', materialsK: 'الخامات', made: 'الصناعة', madeV: 'يدوياً في دبي، عند الطلب',
     viewAll: 'عرض كل القطع', phone: 'الهاتف', email: 'البريد الإلكتروني', whatsapp: 'واتساب', location: 'الموقع',
@@ -559,7 +561,7 @@ const T = {
   },
   en: {
     collection: 'Collection', story: 'Our Story', materials: 'Materials', faq: 'FAQ', contact: 'Contact',
-    pearl: 'Mother-of-Pearl', corporate: 'Corporate Gifts', guide: 'Gift Guide',
+    pearl: 'Mother-of-Pearl', corporate: 'Corporate Gifts', guide: 'Gift Guide', journal: 'Journal', readMore: 'Read the article', journalLede: 'Gift ideas and guides to craft and hospitality from the Muhanna Craft atelier in Dubai.', inArticle: 'Pieces in this article',
     all: 'All', order: 'Order on WhatsApp', explore: 'Shop the collection', back: 'Back to the collection', home: 'Home',
     dims: 'Dimensions', shipping: 'Shipping', materialsK: 'Materials', made: 'Made', madeV: 'By hand in Dubai, to order',
     viewAll: 'View all pieces', phone: 'Phone', email: 'Email', whatsapp: 'WhatsApp', location: 'Location',
@@ -593,6 +595,7 @@ function header(lang, { active = '', altHref, solid = false } = {}) {
     { k: 'pearl', href: gurl(page('mother-of-pearl-gifts'), lang), label: t.pearl },
     { k: 'corporate', href: gurl(page('corporate-gifts'), lang), label: t.corporate },
     { k: 'guide', href: gurl(page('gift-guide'), lang), label: t.guide },
+    ...(J.length ? [{ k: 'journal', href: jurl(null, lang), label: t.journal }] : []),
     { k: 'story', href: gurl(page('about'), lang), label: t.story },
     { k: 'contact', href: home(lang) + '#contact', label: t.contact }
   ];
@@ -633,7 +636,7 @@ function footer(lang) {
 <a href="${wa(hello(lang))}" target="_blank" rel="noopener" aria-label="WhatsApp">${I.wa(18)}</a>
 <a href="mailto:${C.email}" aria-label="${esc(t.email)}">${I.mail(18)}</a></div></div>
 <div><h4>${esc(t.collection)}</h4><ul>${D.categories.map(c => `<li><a href="${curl(c, lang)}">${esc(isAr ? c.ar : c.en)}</a></li>`).join('')}</ul></div>
-<div><h4>${isAr ? 'اكتشف' : 'Discover'}</h4><ul>${D.pages.map(g => `<li><a href="${gurl(g, lang)}">${esc(L(g, 'h1', lang))}</a></li>`).join('')}<li><a href="${home(lang)}#faq">${esc(t.faq)}</a></li><li><a href="${policyUrl(lang)}">${isAr ? 'الشحن والإرجاع والدفع' : 'Shipping, Returns & Payment'}</a></li></ul></div>
+<div><h4>${isAr ? 'اكتشف' : 'Discover'}</h4><ul>${D.pages.map(g => `<li><a href="${gurl(g, lang)}">${esc(L(g, 'h1', lang))}</a></li>`).join('')}${J.length ? `<li><a href="${jurl(null, lang)}">${esc(t.journal)}</a></li>` : ''}<li><a href="${home(lang)}#faq">${esc(t.faq)}</a></li><li><a href="${policyUrl(lang)}">${isAr ? 'الشحن والإرجاع والدفع' : 'Shipping, Returns & Payment'}</a></li></ul></div>
 <div><h4>${esc(t.contact)}</h4><ul>
 <li><a href="tel:${C.phone.replace(/\s/g, '')}" dir="ltr">${esc(C.phone)}</a></li>
 <li><a href="mailto:${C.email}">${esc(C.email)}</a></li>
@@ -1060,6 +1063,64 @@ ${footer(lang)}`;
   }) + body;
 }
 
+/* ---------- journal ---------- */
+const fmtDate = (d, lang) => new Date(d + 'T00:00:00Z').toLocaleDateString(lang === 'ar' ? 'ar-AE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const jcard = (a, lang) => `<a class="card rv" href="${jurl(a, lang)}"><div class="ph">${pic(a.img, L(a, 'h1', lang), { w: 800, h: 1000 })}<span class="go">${I.arrow}</span></div>
+<div class="m"><div class="c">${esc(fmtDate(a.date, lang))}</div><h3>${esc(L(a, 'h1', lang))}</h3><div class="d">${esc(L(a, 'meta', lang).slice(0, 120))}…</div></div></a>`;
+
+function buildJournalIndex(lang) {
+  const t = T[lang], isAr = lang === 'ar';
+  const body = `${header(lang, { active: 'journal', altHref: jurl(null, isAr ? 'en' : 'ar'), solid: true })}
+<main id="main">
+<div class="ph-hero"><div class="wrap">${crumbs(lang, [[null, t.journal]])}<h1>${esc(t.journal)}</h1><p class="lede">${esc(t.journalLede)}</p></div></div>
+<section><div class="wrap"><div class="grid">${J.map(a => jcard(a, lang)).join('')}</div></div></section>
+${ctaBand(lang)}
+</main>
+${footer(lang)}`;
+  return head({ lang, title: `${t.journal} | ${isAr ? C.brandAr : C.brand}`, desc: t.journalLede, canonical: jurl(null, lang), altUrl: jurl(null, isAr ? 'en' : 'ar'),
+    image: absImg(J[0].img), ld: [crumbLD(lang, [[jurl(null, lang), t.journal]]),
+      { '@context': 'https://schema.org', '@type': 'Blog', name: (isAr ? C.brandAr : C.brand) + ' — ' + t.journal, url: ORIGIN + jurl(null, lang), inLanguage: lang,
+        publisher: { '@id': ORIGIN + '/#org' }, blogPost: J.map(a => ({ '@type': 'BlogPosting', headline: L(a, 'title', lang), url: ORIGIN + jurl(a, lang), datePublished: a.date })) }] }) + body;
+}
+
+function buildArticle(a, lang) {
+  const t = T[lang], isAr = lang === 'ar';
+  const mentioned = [];
+  const secs = a.sections.map(sec => {
+    const prods = (sec.products || []).map(bySlug).filter(Boolean);
+    prods.forEach(p => { if (!mentioned.includes(p)) mentioned.push(p); });
+    return `<h2>${esc(L(sec, 'h', lang))}</h2>${(L(sec, 'p', lang) || []).map(x => `<p>${esc(x)}</p>`).join('')}` +
+      (prods.length ? `<ul>${prods.map(p => `<li><a href="${purl(p, lang)}" style="color:var(--tx)">${esc(nm(p, lang))}</a>${p.price ? ` — <span style="color:var(--gold2)">${esc(priceLabel(p, lang))}</span>` : ''}</li>`).join('')}</ul>` : '');
+  }).join('');
+  const others = J.filter(x => x.slug !== a.slug);
+  const body = `${header(lang, { active: 'journal', altHref: jurl(a, isAr ? 'en' : 'ar'), solid: true })}
+<main id="main">
+<article>
+<div class="ph-hero"><div class="wrap">${crumbs(lang, [[jurl(null, lang), t.journal], [null, L(a, 'h1', lang)]])}
+<div class="kick">${esc(fmtDate(a.date, lang))} · ${esc(isAr ? C.brandAr : C.brand)}</div>
+<h1>${esc(L(a, 'h1', lang))}</h1><p class="lede">${esc(L(a, 'intro', lang))}</p></div></div>
+<section><div class="wrap split" style="align-items:start">
+<div class="prose">${secs}
+${a.faq && a.faq.length ? `<h2>${esc(t.faqTitle)}</h2><div class="faq">${a.faq.map(f => `<details><summary>${esc(L(f, 'q', lang))}</summary><p>${esc(L(f, 'a', lang))}</p></details>`).join('')}</div>` : ''}
+<div class="btns" style="margin-top:36px"><a class="btn gold" href="${wa(hello(lang))}" target="_blank" rel="noopener">${I.wa(16)} ${esc(t.order)}</a><a class="btn" href="${home(lang)}#collection">${esc(t.explore)}</a></div>
+</div>
+<div class="frame" style="position:sticky;top:120px">${pic(a.img, L(a, 'h1', lang), { w: 600, h: 750 })}</div>
+</div></section>
+</article>
+${mentioned.length ? `<section class="alt"><div class="wrap"><div class="head"><div><div class="kick">${esc(t.collection)}</div><h2>${esc(t.inArticle)}</h2></div></div><div class="grid g4">${mentioned.slice(0, 8).map(p => card(p, lang)).join('')}</div></div></section>` : ''}
+${others.length ? `<section><div class="wrap"><div class="head"><div><div class="kick">${esc(t.journal)}</div><h2>${esc(isAr ? 'مقالات أخرى' : 'More from the journal')}</h2></div></div><div class="grid">${others.slice(0, 3).map(x => jcard(x, lang)).join('')}</div></div></section>` : ''}
+</main>
+${footer(lang)}`;
+  const ld = [crumbLD(lang, [[jurl(null, lang), t.journal], [jurl(a, lang), L(a, 'h1', lang)]]),
+    { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: L(a, 'title', lang), description: L(a, 'meta', lang), inLanguage: lang,
+      url: ORIGIN + jurl(a, lang), mainEntityOfPage: ORIGIN + jurl(a, lang), image: absImg(a.img), datePublished: a.date, dateModified: a.updated || a.date,
+      author: { '@id': ORIGIN + '/#org' }, publisher: { '@id': ORIGIN + '/#org' },
+      mentions: mentioned.map(p => ({ '@type': 'Product', name: nm(p, lang), url: ORIGIN + purl(p, lang) })) }];
+  if (a.faq && a.faq.length) ld.push(faqLD(a.faq, lang));
+  return head({ lang, title: L(a, 'title', lang), desc: L(a, 'meta', lang), canonical: jurl(a, lang), altUrl: jurl(a, isAr ? 'en' : 'ar'),
+    image: absImg(a.img), ld, type: 'article' }) + body;
+}
+
 /* ---------- shipping, returns & payment policy ---------- */
 const POLICY = {
   ar: { title: 'الشحن والإرجاع والدفع | مهنّا كرافت', h1: 'الشحن والإرجاع والدفع',
@@ -1181,6 +1242,8 @@ ${imgs.filter(n => imgFiles(n)).map(n => `    <image:image><image:loc>${absImg(n
     ...D.categories.flatMap(c => both(curl(c, 'ar'), curl(c, 'en'), 0.9, D.products.filter(p => p.cat === c.slug).map(p => p.img).slice(0, 3))),
     ...D.pages.flatMap(g => both(gurl(g, 'ar'), gurl(g, 'en'), 0.8, [g.img])),
     ...both(policyUrl('ar'), policyUrl('en'), 0.5, []),
+    ...(J.length ? both(jurl(null, 'ar'), jurl(null, 'en'), 0.7, []) : []),
+    ...J.flatMap(a => both(jurl(a, 'ar'), jurl(a, 'en'), 0.8, [a.img])),
     ...D.products.flatMap(p => both(purl(p, 'ar'), purl(p, 'en'), 0.8, [p.img, ...(p.gallery || [])]))
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -1243,6 +1306,9 @@ ${D.categories.map(c => `- [${c.en} (${c.ar})](${ORIGIN}${curl(c, 'en')}): ${c.m
 
 ## Guides
 ${D.pages.map(g => `- [${g.h1En}](${ORIGIN}${gurl(g, 'en')}): ${g.metaEn}`).join('\n')}
+
+## Journal (gift ideas & guides)
+${J.map(a => `- [${a.h1En}](${ORIGIN}${jurl(a, 'en')}): ${a.metaEn} (Arabic: ${ORIGIN}${jurl(a, 'ar')})`).join('\n')}
 
 ## Products
 ${D.products.map(p => {
@@ -1313,7 +1379,7 @@ function buildVercel() {
   add('/en/products/:handle*', '/en#collection'); add('/products/:handle*', '/#collection');
   add('/en/collections/:slug*', '/en#collection'); add('/collections/:slug*', '/#collection');
   add('/en/pages/:handle*', '/en/about'); add('/pages/:handle*', '/about');
-  add('/en/blogs/:path*', '/en/gift-guide'); add('/blogs/:path*', '/gift-guide');
+  add('/en/blogs/:path*', '/en/journal'); add('/blogs/:path*', '/journal');
   add('/en/policies/:path*', '/en#contact'); add('/policies/:path*', '/#contact');
   add('/en/search', '/en#collection'); add('/search', '/#collection');
   for (const s of ['cart', 'checkout', 'account']) {
@@ -1366,6 +1432,10 @@ w('en/index.html', buildHome('en'));
 for (const c of D.categories) { w(`c/${c.slug}/index.html`, buildCategory(c, 'ar')); w(`en/c/${c.slug}/index.html`, buildCategory(c, 'en')); }
 for (const g of D.pages) { w(`${g.slug}/index.html`, buildGuide(g, 'ar')); w(`en/${g.slug}/index.html`, buildGuide(g, 'en')); }
 for (const p of D.products) { w(`p/${p.slug}/index.html`, buildProduct(p, 'ar')); w(`en/p/${p.slug}/index.html`, buildProduct(p, 'en')); }
+if (J.length) {
+  w('journal/index.html', buildJournalIndex('ar')); w('en/journal/index.html', buildJournalIndex('en'));
+  for (const a of J) { w(`journal/${a.slug}/index.html`, buildArticle(a, 'ar')); w(`en/journal/${a.slug}/index.html`, buildArticle(a, 'en')); }
+}
 w('shipping-returns/index.html', buildPolicy('ar'));
 w('en/shipping-returns/index.html', buildPolicy('en'));
 w('orders/index.html', buildOrdersAdmin());

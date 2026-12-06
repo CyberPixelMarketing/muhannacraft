@@ -480,12 +480,12 @@
     },
     {
       "source": "/en/blogs/:path*",
-      "destination": "/en/gift-guide",
+      "destination": "/en/journal",
       "permanent": true
     },
     {
       "source": "/blogs/:path*",
-      "destination": "/gift-guide",
+      "destination": "/journal",
       "permanent": true
     },
     {

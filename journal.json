@@ -1,0 +1,201 @@
+{
+  "_readme": "Journal articles. Each article has Arabic (Ar) and English (En) text. Products are referenced by slug and shown with their price. Run: node build.js",
+  "articles": [
+    {
+      "slug": "luxury-ramadan-eid-gifts",
+      "date": "2026-12-06",
+      "img": "product-6.jpg",
+      "titleEn": "Luxury Ramadan & Eid Gifts 2027 in the UAE – Handmade Ideas",
+      "titleAr": "هدايا رمضان والعيد الفاخرة 2027 في الإمارات — أفكار مصنوعة يدوياً",
+      "h1En": "Luxury Ramadan & Eid Gift Ideas for 2027",
+      "h1Ar": "أفكار هدايا رمضان والعيد الفاخرة لعام 2027",
+      "metaEn": "Handmade Ramadan and Eid gift ideas for 2027 in the UAE and GCC: walnut and mother-of-pearl serving trays, incense burners, coffee dishes and personalised gifts, with prices.",
+      "metaAr": "أفكار هدايا رمضان والعيد 2027 في الإمارات والخليج: صواني ضيافة ومباخر وصحون قهوة وهدايا بالاسم من خشب الجوز والصدف، مع الأسعار.",
+      "introEn": "Ramadan 2027 is expected to begin around 8 February in the UAE, with Eid Al Fitr around 9–10 March (final dates depend on the moon sighting). It is the season of iftar invitations, majlis visits and Eid gifts — and the best Ramadan gifts are the ones used at those very gatherings. Here are our handmade ideas, by budget, in walnut wood, natural leather and mother-of-pearl.",
+      "introAr": "يُتوقع أن يبدأ رمضان 2027 في الإمارات نحو 8 فبراير، وأن يكون عيد الفطر نحو 9–10 مارس (التواريخ النهائية حسب رؤية الهلال). إنه موسم دعوات الإفطار وزيارات المجالس وهدايا العيد، وأجمل هدايا رمضان هي التي تُستخدم في هذه اللقاءات نفسها. إليك أفكارنا المصنوعة يدوياً من خشب الجوز والجلد الطبيعي والصدف، مرتبة حسب الميزانية.",
+      "sections": [
+        {
+          "hEn": "For the iftar table and majlis",
+          "hAr": "لمائدة الإفطار والمجلس",
+          "pEn": ["A serving tray is the centrepiece of Ramadan hospitality: it carries dates, coffee and sweets from the first night to the last. Our walnut serving tray is inlaid by hand with mother-of-pearl, and the incense burner (mabkhara) completes the welcome the moment guests arrive."],
+          "pAr": ["صينية الضيافة هي محور الضيافة في رمضان، تحمل التمر والقهوة والحلويات من الليلة الأولى حتى الأخيرة. صينيتنا من خشب الجوز مطعّمة يدوياً بالصدف، والمبخرة تكمل الترحيب لحظة وصول الضيوف."],
+          "products": ["luxury-serving-tray-walnut-mother-of-pearl", "luxury-walnut-textured-leather-incense-burner-mabkhara", "luxury-tissue-box-walnut-leather-mother-of-pearl"]
+        },
+        {
+          "hEn": "Thoughtful gifts under AED 600",
+          "hAr": "هدايا مدروسة بأقل من 600 درهم",
+          "pEn": ["Coffee dishes and coasters are small, but they are used every evening of Ramadan. A pair of espresso dishes or a set of coasters makes a refined gift for hosts, colleagues and family, and the triple candle tray brings warm light to the iftar table."],
+          "pAr": ["صحون القهوة والكوسترات قطع صغيرة لكنها تُستخدم كل مساء في رمضان. زوج من صحون الإسبريسو أو طقم كوسترات هدية راقية للمضيفين والزملاء والعائلة، وصينية الشموع الثلاثية تضيف ضوءاً دافئاً لمائدة الإفطار."],
+          "products": ["luxury-coffee-dish-walnut-mother-of-pearl", "walnut-wood-emerald-leather-coaster-with-mother-of-pearl-inlay", "luxury-triple-candle-tray-walnut-mother-of-pearl"]
+        },
+        {
+          "hEn": "Personal Eid gifts",
+          "hAr": "هدايا العيد الشخصية",
+          "pEn": ["For Eid, a gift that carries a name feels personal. Our keychains and car hanging ornaments set a name or phrase in Kufic calligraphy in mother-of-pearl — a meaningful Eid gift for children, siblings and friends."],
+          "pAr": ["في العيد، الهدية التي تحمل اسماً تكون أقرب إلى القلب. تعليقات المفاتيح وتعليقات السيارة لدينا تكتب الاسم أو العبارة بالخط الكوفي المطعّم بالصدف — هدية عيد ذات معنى للأبناء والإخوة والأصدقاء."],
+          "products": ["handcrafted-walnut-wood-leather-keychain-with-kufic-inlay", "luxury-car-hanging-ornament-walnut-wood-with-mother-of-pearl-inlay"]
+        },
+        {
+          "hEn": "When to order",
+          "hAr": "متى تطلب",
+          "pEn": ["Every piece is made by hand to order and most ship within 7 working days, so order at least two weeks before you need it — and earlier for personalised pieces or larger quantities. For corporate Ramadan gifting, write to us a month ahead."],
+          "pAr": ["كل قطعة تُصنع يدوياً عند الطلب وتُشحن معظمها خلال 7 أيام عمل، لذلك اطلب قبل موعدك بأسبوعين على الأقل، وأبكر من ذلك للقطع المخصصة بالاسم أو الكميات الكبيرة. ولهدايا الشركات في رمضان تواصل معنا قبل شهر."]
+        }
+      ],
+      "faq": [
+        {"qEn": "When does Ramadan 2027 start in the UAE?", "aEn": "Astronomical forecasts expect Ramadan 2027 to begin around Monday 8 February in the UAE, with Eid Al Fitr around 9 or 10 March. Final dates are confirmed by the UAE moon-sighting committee.",
+         "qAr": "متى يبدأ رمضان 2027 في الإمارات؟", "aAr": "تشير التوقعات الفلكية إلى أن رمضان 2027 يبدأ نحو يوم الاثنين 8 فبراير في الإمارات، وأن عيد الفطر يكون نحو 9 أو 10 مارس. وتُعلن التواريخ النهائية من لجنة رؤية الهلال."},
+        {"qEn": "What is a good luxury Ramadan gift in Dubai?", "aEn": "Hospitality pieces that are used during iftar and majlis visits: a serving tray, an incense burner (mabkhara), a tissue box or coffee dishes. Handmade walnut and mother-of-pearl pieces from Muhanna Craft start from AED 250.",
+         "qAr": "ما هي أفضل هدية رمضان فاخرة في دبي؟", "aAr": "قطع الضيافة التي تُستخدم في الإفطار وزيارات المجالس: صينية ضيافة، مبخرة، علبة مناديل أو صحون قهوة. تبدأ قطع مهنّا كرافت اليدوية من خشب الجوز والصدف من 250 درهم."}
+      ]
+    },
+    {
+      "slug": "corporate-gift-ideas-uae",
+      "date": "2026-12-06",
+      "img": "product-card-holder.jpg",
+      "titleEn": "Luxury Corporate Gift Ideas in the UAE – By Budget (AED)",
+      "titleAr": "أفكار هدايا شركات فاخرة في الإمارات — حسب الميزانية",
+      "h1En": "Corporate Gift Ideas for the UAE, by Budget",
+      "h1Ar": "أفكار هدايا الشركات في الإمارات حسب الميزانية",
+      "metaEn": "Handmade corporate gift ideas for clients, partners and VIPs in Dubai and the UAE — walnut and mother-of-pearl desk and majlis pieces from AED 150 to AED 2,000.",
+      "metaAr": "أفكار هدايا شركات مصنوعة يدوياً للعملاء والشركاء وكبار الشخصيات في دبي والإمارات — قطع مكتب ومجلس من خشب الجوز والصدف من 150 إلى 2,000 درهم.",
+      "introEn": "In the UAE, a corporate gift is part of the relationship. Branded mugs and power banks are forgotten quickly; a handmade piece that sits on a desk or in a majlis is seen every day. Here is how we suggest choosing by budget and by recipient.",
+      "introAr": "في الإمارات، هدية الشركة جزء من العلاقة. الأكواب وبطاريات الشحن المطبوع عليها الشعار تُنسى سريعاً، أما القطعة اليدوية التي تبقى على المكتب أو في المجلس فتُرى كل يوم. إليك طريقتنا في الاختيار حسب الميزانية والشخص.",
+      "sections": [
+        {
+          "hEn": "Under AED 300 — for teams and large lists",
+          "hAr": "أقل من 300 درهم — لفرق العمل والقوائم الكبيرة",
+          "pEn": ["Personalised keychains and car ornaments with a name in Kufic calligraphy, or a walnut coaster with mother-of-pearl inlay. They work well for employees, event guests and large client lists."],
+          "pAr": ["تعليقات مفاتيح وتعليقات سيارة بالاسم بالخط الكوفي، أو كوستر من خشب الجوز المطعّم بالصدف. مناسبة للموظفين وضيوف الفعاليات وقوائم العملاء الكبيرة."],
+          "products": ["handcrafted-walnut-wood-leather-keychain-with-kufic-inlay", "luxury-car-hanging-ornament-walnut-wood-with-mother-of-pearl-inlay", "walnut-wood-emerald-leather-coaster-with-mother-of-pearl-inlay"]
+        },
+        {
+          "hEn": "AED 300–600 — for clients and managers",
+          "hAr": "من 300 إلى 600 درهم — للعملاء والمدراء",
+          "pEn": ["Desk pieces that are used daily: a walnut business card holder, a phone stand or a cigar ashtray, each inlaid with mother-of-pearl. A considered gift for clients, partners and a new role."],
+          "pAr": ["قطع مكتب تُستخدم يومياً: حامل بطاقات عمل من خشب الجوز، حامل هاتف أو منفضة سيجار، وكلها مطعّمة بالصدف. هدية مدروسة للعملاء والشركاء ولمنصب جديد."],
+          "products": ["the-apex-walnut-business-card-holder", "luxury-phone-stand-walnut-mother-of-pearl", "handcrafted-walnut-wood-cigar-ashtray-with-mother-of-pearl-inlay"]
+        },
+        {
+          "hEn": "AED 900 and above — for VIPs, boards and delegations",
+          "hAr": "من 900 درهم فأكثر — لكبار الشخصيات ومجالس الإدارة والوفود",
+          "pEn": ["For senior guests and government delegations, majlis pieces carry the most meaning: the incense burner (mabkhara), the tissue box and the walnut serving tray."],
+          "pAr": ["لكبار الضيوف والوفود الحكومية، قطع المجلس تحمل المعنى الأكبر: المبخرة، علبة المناديل، وصينية الضيافة من خشب الجوز."],
+          "products": ["luxury-walnut-textured-leather-incense-burner-mabkhara", "luxury-tissue-box-walnut-leather-mother-of-pearl", "luxury-serving-tray-walnut-mother-of-pearl"]
+        },
+        {
+          "hEn": "Timing and quantities",
+          "hAr": "التوقيت والكميات",
+          "pEn": ["Peak seasons are Ramadan, Eid, UAE National Day (2 December) and year-end. Because every piece is handmade, allow two to four weeks for quantities and personalisation. Tell us the pieces, quantities and date on WhatsApp and we will confirm a timeline."],
+          "pAr": ["المواسم الأهم هي رمضان والعيد واليوم الوطني الإماراتي (2 ديسمبر) ونهاية العام. ولأن كل قطعة تُصنع يدوياً، اترك من أسبوعين إلى أربعة أسابيع للكميات والتخصيص. أخبرنا عبر واتساب بالقطع والكميات والموعد وسنؤكد لك الجدول الزمني."]
+        }
+      ],
+      "faq": [
+        {"qEn": "Can you make corporate gifts in quantity?", "aEn": "Yes. Desk and hospitality pieces can be made in quantity for clients, partners and teams, and keychains and car ornaments can be personalised with names. Lead time depends on the quantity.",
+         "qAr": "هل تصنعون هدايا الشركات بكميات؟", "aAr": "نعم. يمكن صنع قطع المكتب والضيافة بكميات للعملاء والشركاء وفرق العمل، ويمكن تخصيص تعليقات المفاتيح والسيارة بالأسماء. تعتمد مدة التنفيذ على الكمية."},
+        {"qEn": "How do companies pay?", "aEn": "Orders are paid in cash on delivery. For large corporate orders, contact us on WhatsApp to agree the details.",
+         "qAr": "كيف تدفع الشركات؟", "aAr": "الطلبات تُدفع نقداً عند الاستلام. وللطلبات الكبيرة للشركات تواصل معنا عبر واتساب للاتفاق على التفاصيل."}
+      ]
+    },
+    {
+      "slug": "how-to-choose-luxury-mabkhara",
+      "date": "2026-12-06",
+      "img": "product-1.jpg",
+      "titleEn": "How to Choose a Luxury Incense Burner (Mabkhara) for Your Majlis",
+      "titleAr": "كيف تختار مبخرة فاخرة لمجلسك",
+      "h1En": "How to Choose a Luxury Mabkhara for the Majlis",
+      "h1Ar": "كيف تختار مبخرة فاخرة للمجلس",
+      "metaEn": "A practical guide to choosing a luxury incense burner (mabkhara) for oud and bakhoor: materials, size, safety and care — plus a handmade walnut, leather and mother-of-pearl mabkhara.",
+      "metaAr": "دليل عملي لاختيار مبخرة فاخرة للعود والبخور: الخامات والحجم والأمان والعناية — مع مبخرة يدوية من خشب الجوز والجلد والصدف.",
+      "introEn": "In Emirati and Gulf homes, the mabkhara is the first welcome a guest receives and the last farewell. Burning oud or bakhoor in it is a daily ritual, so the piece itself deserves care. Here is what to look for.",
+      "introAr": "في البيوت الإماراتية والخليجية، المبخرة هي أول ترحيب يتلقاه الضيف وآخر وداع. وبما أن تبخير العود أو البخور عادة يومية، فإن المبخرة نفسها تستحق العناية في اختيارها. إليك ما يجب أن تنتبه له.",
+      "sections": [
+        {
+          "hEn": "1. A heat-safe bowl",
+          "hAr": "1. وعاء آمن للحرارة",
+          "pEn": ["Charcoal and electric heaters get hot. A good mabkhara keeps the heat in a metal bowl at the top, away from wood and leather, with enough height between the bowl and the base so the body stays cool to the touch when it is passed between guests."],
+          "pAr": ["الفحم والمباخر الكهربائية تسخن كثيراً. المبخرة الجيدة تحفظ الحرارة في وعاء معدني في الأعلى بعيداً عن الخشب والجلد، مع ارتفاع كافٍ بين الوعاء والقاعدة حتى يبقى جسمها بارداً عند تمريرها بين الضيوف."]
+        },
+        {
+          "hEn": "2. A stable base",
+          "hAr": "2. قاعدة ثابتة",
+          "pEn": ["The mabkhara is lifted and handed around, then set down on tables and carpets. A wide, weighted base prevents tipping. Our mabkhara sits on its own 20 × 10.4 cm base for this reason."],
+          "pAr": ["المبخرة تُرفع وتُمرر ثم توضع على الطاولات والسجاد، لذا فالقاعدة العريضة الثقيلة تمنع انقلابها. ولهذا السبب تأتي مبخرتنا مع قاعدة خاصة بمقاس 20 × 10.4 سم."]
+        },
+        {
+          "hEn": "3. Materials that age well",
+          "hAr": "3. خامات تزداد جمالاً مع الوقت",
+          "pEn": ["Plastic and painted metal look tired quickly. Walnut wood deepens in colour, natural leather softens, and mother-of-pearl keeps its lustre for decades — which is why these three materials define a luxury majlis piece."],
+          "pAr": ["البلاستيك والمعدن المطلي يفقدان رونقهما سريعاً، أما خشب الجوز فيزداد عمقاً في لونه، والجلد الطبيعي يزداد نعومة، والصدف يحتفظ بلمعته لعقود — ولهذا تعرّف هذه الخامات الثلاث قطعة المجلس الفاخرة."],
+          "products": ["luxury-walnut-textured-leather-incense-burner-mabkhara"]
+        },
+        {
+          "hEn": "4. Care",
+          "hAr": "4. العناية",
+          "pEn": ["Let the bowl cool before cleaning, empty ash regularly, and wipe the wood and leather with a soft dry cloth. Avoid water and chemical cleaners on the mother-of-pearl."],
+          "pAr": ["اترك الوعاء يبرد قبل التنظيف، وأفرغ الرماد باستمرار، وامسح الخشب والجلد بقطعة قماش ناعمة وجافة. وتجنّب الماء والمنظفات الكيميائية على الصدف."]
+        },
+        {
+          "hEn": "Complete the majlis",
+          "hAr": "أكمل المجلس",
+          "pEn": ["A mabkhara is often paired with a tissue box and a serving tray in the same materials, so the majlis reads as one set."],
+          "pAr": ["كثيراً ما تُنسّق المبخرة مع علبة مناديل وصينية ضيافة بنفس الخامات، ليبدو المجلس طقماً واحداً متناسقاً."],
+          "products": ["luxury-tissue-box-walnut-leather-mother-of-pearl", "luxury-serving-tray-walnut-mother-of-pearl"]
+        }
+      ],
+      "faq": [
+        {"qEn": "Is a wooden mabkhara safe to use with charcoal?", "aEn": "Yes, when the coal sits in the metal bowl at the top and the wood and leather are kept away from the heat. Never leave burning coal unattended.",
+         "qAr": "هل المبخرة الخشبية آمنة مع الفحم؟", "aAr": "نعم، عندما يوضع الفحم في الوعاء المعدني العلوي ويبقى الخشب والجلد بعيدين عن الحرارة. ولا تترك الفحم مشتعلاً دون مراقبة."},
+        {"qEn": "How much does a luxury mabkhara cost in the UAE?", "aEn": "Handmade luxury incense burners vary widely; the Muhanna Craft walnut, leather and mother-of-pearl mabkhara is AED 1,200, made to order in Dubai.",
+         "qAr": "كم سعر المبخرة الفاخرة في الإمارات؟", "aAr": "تتفاوت أسعار المباخر الفاخرة اليدوية كثيراً؛ ومبخرة مهنّا كرافت من خشب الجوز والجلد والصدف سعرها 1,200 درهم، وتُصنع عند الطلب في دبي."}
+      ]
+    },
+    {
+      "slug": "luxury-gifts-for-men-uae",
+      "date": "2026-12-06",
+      "img": "product-7.jpg",
+      "titleEn": "Luxury Gifts for Men in the UAE – Handmade Walnut & Mother-of-Pearl",
+      "titleAr": "هدايا رجالية فاخرة في الإمارات — من خشب الجوز والصدف",
+      "h1En": "Luxury Gifts for the Man Who Has Everything",
+      "h1Ar": "هدايا فاخرة للرجل الذي يملك كل شيء",
+      "metaEn": "Handmade luxury gifts for men in Dubai and the UAE: walnut card holders, phone stands, cigar ashtrays, Kufic name keychains and majlis pieces, with prices in AED.",
+      "metaAr": "هدايا رجالية فاخرة مصنوعة يدوياً في دبي والإمارات: حامل بطاقات، حامل هاتف، منفضة سيجار، تعليقة مفاتيح بالاسم بالخط الكوفي وقطع للمجلس، مع الأسعار.",
+      "introEn": "Finding a gift for a father, a husband or a business partner who already owns everything is hard. The answer is rarely another gadget — it is something made by hand that he will use every day. Here are our suggestions.",
+      "introAr": "إيجاد هدية لأب أو زوج أو شريك عمل يملك كل شيء أمر صعب. والحل نادراً ما يكون جهازاً آخر، بل قطعة مصنوعة يدوياً يستخدمها كل يوم. إليك اقتراحاتنا.",
+      "sections": [
+        {
+          "hEn": "For his desk",
+          "hAr": "لمكتبه",
+          "pEn": ["A walnut business card holder or phone stand inlaid with mother-of-pearl turns a desk into a statement. These are our most popular gifts for a promotion, a new office or a business milestone."],
+          "pAr": ["حامل بطاقات العمل أو حامل الهاتف من خشب الجوز المطعّم بالصدف يحوّل المكتب إلى واجهة أنيقة. وهي من أكثر هدايانا طلباً للترقيات والمكاتب الجديدة والإنجازات المهنية."],
+          "products": ["the-apex-walnut-business-card-holder", "luxury-phone-stand-walnut-mother-of-pearl"]
+        },
+        {
+          "hEn": "For the cigar lover",
+          "hAr": "لمحب السيجار",
+          "pEn": ["A solid walnut cigar ashtray with mother-of-pearl inlay — a piece for the terrace or the majlis that stays beautiful for years."],
+          "pAr": ["منفضة سيجار من خشب الجوز المطعّم بالصدف — قطعة للشرفة أو المجلس تبقى جميلة لسنوات."],
+          "products": ["handcrafted-walnut-wood-cigar-ashtray-with-mother-of-pearl-inlay"]
+        },
+        {
+          "hEn": "Something with his name",
+          "hAr": "شيء يحمل اسمه",
+          "pEn": ["A keychain or car hanging ornament with his name in Kufic calligraphy, inlaid in mother-of-pearl. Small, personal and with him every day — from AED 150."],
+          "pAr": ["تعليقة مفاتيح أو تعليقة سيارة تحمل اسمه بالخط الكوفي المطعّم بالصدف. صغيرة وشخصية وترافقه كل يوم — من 150 درهم."],
+          "products": ["handcrafted-walnut-wood-leather-keychain-with-kufic-inlay", "luxury-car-hanging-ornament-walnut-wood-with-mother-of-pearl-inlay"]
+        },
+        {
+          "hEn": "For his majlis",
+          "hAr": "لمجلسه",
+          "pEn": ["For the man who hosts, the mabkhara is the most meaningful gift of all: it is part of every welcome in his majlis."],
+          "pAr": ["للرجل المضياف، المبخرة هي أكثر الهدايا معنى، فهي جزء من كل ترحيب في مجلسه."],
+          "products": ["luxury-walnut-textured-leather-incense-burner-mabkhara"]
+        }
+      ],
+      "faq": [
+        {"qEn": "What is a unique gift for a man in Dubai?", "aEn": "A handmade piece he uses daily — a walnut and mother-of-pearl card holder, phone stand or a keychain with his name in Kufic calligraphy. Muhanna Craft makes these by hand in Dubai, from AED 150.",
+         "qAr": "ما هي الهدية المميزة للرجل في دبي؟", "aAr": "قطعة يدوية يستخدمها يومياً — حامل بطاقات أو حامل هاتف من خشب الجوز والصدف، أو تعليقة مفاتيح باسمه بالخط الكوفي. تصنعها مهنّا كرافت يدوياً في دبي، ابتداءً من 150 درهم."}
+      ]
+    }
+  ]
+}
