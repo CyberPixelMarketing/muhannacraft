@@ -231,7 +231,7 @@ body[dir=rtl] .util{letter-spacing:0;font-size:.8125rem}
 .site.fixed{position:fixed;transform:translateY(-38px);transition:transform .3s}
 .bar{display:grid;grid-template-columns:auto 1fr auto;border-bottom:1px solid var(--line);height:76px}
 .brand{display:flex;align-items:center;padding-inline-end:28px;border-inline-end:1px solid var(--line)}
-.brand img{height:22px;width:auto}
+.brand img{height:50px;width:auto}
 .bar>nav{display:flex;justify-content:center;min-width:0}
 .menu{display:none;justify-content:center;align-items:stretch;gap:2px;height:100%}
 .menu>li{list-style:none;position:relative;display:flex}
@@ -456,7 +456,7 @@ footer h4{font-weight:400;font-size:.75rem;letter-spacing:.2em;text-transform:up
 body[dir=rtl] footer h4{letter-spacing:0;font-size:.875rem}
 footer li{list-style:none;margin-bottom:9px;color:var(--mute);font-size:.9375rem}
 footer li a:hover{color:var(--gold2)}
-.flogo img{height:24px;width:auto;margin-bottom:20px}
+.flogo img{height:58px;width:auto;margin-bottom:20px}
 .fsoc{display:flex;gap:10px;margin-top:22px}
 .fsoc a{width:42px;height:42px;border:1px solid var(--line2);border-radius:50%;display:grid;place-items:center;transition:.25s}
 .fsoc a:hover{border-color:var(--gold);color:var(--gold)}
@@ -610,7 +610,7 @@ function header(lang, { active = '', altHref, solid = false } = {}) {
 <a class="hide" href="${C.instagram}" target="_blank" rel="noopener">${I.ig(14)} Instagram</a></div>
 </div></div>
 <div class="wrap bar">
-<a class="brand" href="${home(lang)}" aria-label="${brand}"><img src="/img/logo.png" alt="${brand}" width="95" height="22"></a>
+<a class="brand" href="${home(lang)}" aria-label="${brand}"><img src="/img/logo-craft.png" alt="${brand}" width="145" height="50"></a>
 <nav aria-label="${isAr ? 'القائمة الرئيسية' : 'Main menu'}"><ul class="menu">
 ${items.map(it => `<li><a href="${it.href}"${active === it.k ? ' aria-current="page"' : ''}>${esc(it.label)}${it.sub ? I.chev : ''}</a>${it.sub ? `<div class="drop">${it.sub.map(([h, l]) => `<a href="${h}">${esc(l)}</a>`).join('')}</div>` : ''}</li>`).join('\n')}
 </ul></nav>
@@ -630,7 +630,7 @@ function footer(lang) {
   const brand = esc(isAr ? C.brandAr : C.brand);
   return `<footer><div class="wrap">
 <div class="fgrid">
-<div><a class="flogo" href="${home(lang)}"><img src="/img/logo.png" alt="${brand}" width="104" height="24" loading="lazy"></a>
+<div><a class="flogo" href="${home(lang)}"><img src="/img/logo-craft.png" alt="${brand}" width="139" height="48" loading="lazy"></a>
 <p style="color:var(--mute);max-width:34ch;font-size:.9375rem">${esc(isAr ? C.taglineAr + ' — صناعة يدوية في دبي.' : C.tagline + ' — handmade in Dubai.')}</p>
 <div class="fsoc"><a href="${C.instagram}" target="_blank" rel="noopener" aria-label="Instagram">${I.ig(18)}</a>
 <a href="${wa(hello(lang))}" target="_blank" rel="noopener" aria-label="WhatsApp">${I.wa(18)}</a>
