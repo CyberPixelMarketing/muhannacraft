@@ -436,7 +436,8 @@ body[dir=rtl] .lbl{letter-spacing:0;font-size:.875rem}
 .ofm [aria-invalid=true]{border-color:#c46a5a}
 .row2{display:grid;gap:14px;grid-template-columns:2fr 1fr}
 .btn.full{width:100%}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.ofm{position:relative}
+.hp{position:absolute;top:0;inset-inline-start:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);opacity:0;pointer-events:none;border:0;padding:0;min-height:0}
 .fine{font-size:.8125rem;color:var(--mute)}.fine a{text-decoration:underline}
 .omsg{font-size:.9375rem;color:#e0a090}
 .ook{border:1px solid var(--gold);padding:22px;border-radius:var(--r)}.ook h3{color:var(--gold2);margin-bottom:8px}.ook p{color:var(--mute);margin-bottom:16px}
