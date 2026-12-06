@@ -1,6 +1,7 @@
 // POST /api/order — saves a cash-on-delivery order to the private Vercel Blob store.
 // Prices and shipping are always recalculated here from products.json (never trusted from the browser).
 const { put } = require('@vercel/blob');
+const notify = require('./_notify');
 const D = require('../products.json');
 
 const COUNTRIES = { AE: 'United Arab Emirates', SA: 'Saudi Arabia', QA: 'Qatar', KW: 'Kuwait', BH: 'Bahrain', OM: 'Oman' };
@@ -46,5 +47,6 @@ module.exports = async (req, res) => {
     console.error('order save failed', e);
     return res.status(500).json({ ok: false, error: 'save' });
   }
+  try { await notify(order); } catch (e) { console.error('notify error', e); }
   return res.status(200).json({ ok: true, id, total: order.total });
 };
