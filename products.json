@@ -33,7 +33,20 @@
       "KW",
       "BH",
       "OM"
-    ]
+    ],
+    "currency": "AED",
+    "paymentMethod": "Cash on delivery",
+    "paymentMethodAr": "الدفع عند الاستلام",
+    "shipping": {
+      "AE": 0,
+      "SA": 70,
+      "QA": 70,
+      "KW": 70,
+      "BH": 70,
+      "OM": 70
+    },
+    "shippingPerPieceGCC": 70,
+    "returnDays": 14
   },
   "story": {
     "ar": "بدأ كل شيء في متجر صغير في دمشق. في عام 1971، بدأ جدّي، محمد خالد طيارة، رحلته في صناعة الحقائب من الجلود في حي الصالحية. منذ تلك اللحظة، أصبحت الحرفية جزءاً من هوية عائلتنا. كأطفال، كنت أنا وأخي نقضي ساعات في ورشته… نراقب، نتعلّم، ونقع في حب التفاصيل الصغيرة. وهذا الشغف… بقي معنا. كبرنا، واتجهنا إلى عالم التكنولوجيا، وعملنا لأكثر من 15 عاماً في البرمجة والذكاء الاصطناعي. لكن حب الحرفة لم يغادرنا يوماً. واليوم، نعود إلى الجذور… بطريقتنا الخاصة. نمزج الجلد الطبيعي مع الخشب والصدف، لنصنع قطعاً عصرية، فريدة، ومليئة بالتفاصيل. مهنّا كرافت ليست مجرد منتجات، بل هي قصة عائلة… تراث… وشغف ينتقل عبر الأجيال.",
@@ -183,7 +196,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": true,
-      "price": null
+      "price": 1200
     },
     {
       "slug": "luxury-serving-tray-walnut-mother-of-pearl",
@@ -210,7 +223,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": true,
-      "price": null
+      "price": 2000
     },
     {
       "slug": "luxury-tissue-box-walnut-leather-mother-of-pearl",
@@ -241,7 +254,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": true,
-      "price": null
+      "price": 900
     },
     {
       "slug": "luxury-personal-tray-walnut-leather-mother-of-pearl",
@@ -272,7 +285,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": false,
-      "price": null
+      "price": 350
     },
     {
       "slug": "luxury-square-walnut-wood-tea-saucer-with-pearl-inlay",
@@ -296,7 +309,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": false,
-      "price": null
+      "price": 250
     },
     {
       "slug": "luxury-coffee-dish-walnut-mother-of-pearl",
@@ -319,7 +332,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": false,
-      "price": null
+      "price": 250
     },
     {
       "slug": "luxury-espresso-dish-round-walnut-mother-of-pearl",
@@ -342,7 +355,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": false,
-      "price": null
+      "price": 250
     },
     {
       "slug": "luxury-espresso-dish-square-walnut-mother-of-pearl",
@@ -365,7 +378,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": false,
-      "price": null
+      "price": 250
     },
     {
       "slug": "walnut-wood-emerald-leather-coaster-with-mother-of-pearl-inlay",
@@ -389,7 +402,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": true,
-      "price": null
+      "price": 250
     },
     {
       "slug": "square-coaster-walnut-leather-mother-of-pearl",
@@ -412,7 +425,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": false,
-      "price": null
+      "price": 250
     },
     {
       "slug": "luxury-triple-candle-tray-walnut-mother-of-pearl",
@@ -439,7 +452,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": false,
-      "price": null
+      "price": 550
     },
     {
       "slug": "luxury-vertical-walnut-tan-leather-tealight-holder",
@@ -469,7 +482,21 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": false,
-      "price": null
+      "price": 250,
+      "variants": [
+        {
+          "id": "small",
+          "en": "Small (7 × 11 cm)",
+          "ar": "صغير (7 × 11 سم)",
+          "price": 250
+        },
+        {
+          "id": "big",
+          "en": "Big (7 × 15 cm)",
+          "ar": "كبير (7 × 15 سم)",
+          "price": 350
+        }
+      ]
     },
     {
       "slug": "walnut-mother-of-pearl-executive-candle-base",
@@ -546,7 +573,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": false,
-      "price": null
+      "price": 350
     },
     {
       "slug": "the-solid-walnut-executive-pen-base",
@@ -605,7 +632,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": true,
-      "price": null
+      "price": 350
     },
     {
       "slug": "handcrafted-walnut-wood-cigar-ashtray-with-mother-of-pearl-inlay",
@@ -633,7 +660,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": false,
-      "price": null
+      "price": 350
     },
     {
       "slug": "luxury-croc-embossed-leather-handbag-with-walnut-pearl-handle",
@@ -668,7 +695,7 @@
         "تتضمّن حقيبة الغبار"
       ],
       "hasImg": false,
-      "price": null
+      "price": 1500
     },
     {
       "slug": "luxury-emerald-leather-handbag-walnut-pearl-handle",
@@ -732,7 +759,7 @@
         "يحمل بصمة حِرَفية مهنّا"
       ],
       "hasImg": false,
-      "price": null
+      "price": 900
     },
     {
       "slug": "handcrafted-walnut-wood-leather-keychain-with-kufic-inlay",
@@ -767,7 +794,7 @@
         "لمسة حرفية تعكس هوية مهنّا"
       ],
       "hasImg": true,
-      "price": null
+      "price": 150
     },
     {
       "slug": "luxury-car-hanging-ornament-walnut-wood-with-mother-of-pearl-inlay",
@@ -803,7 +830,7 @@
       "gallery": [
         "product-car-hanging (2).jpg"
       ],
-      "price": null
+      "price": 150
     }
   ],
   "faq": [

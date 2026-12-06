@@ -264,6 +264,42 @@ body[dir=rtl] .spec dt{letter-spacing:0;font-size:.875rem}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
 .tags a,.tags span{border:1px solid var(--line);padding:5px 12px;font-size:.8125rem;color:var(--mute)}
 .note{font-size:.875rem;color:var(--mute);margin-top:18px}
+/* shop */
+.card .pr{font-size:.9375rem;color:var(--gold2);margin-top:2px}
+.pprice{font-family:var(--disp);font-size:2rem;color:var(--gold2);line-height:1.2}
+.cod{font-size:.8125rem;color:var(--mute);margin:6px 0 22px}
+.buy{margin-bottom:8px}
+.vars{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.var{border:1px solid var(--line2);padding:10px 14px;cursor:pointer;font-size:.9375rem;display:flex;align-items:center;gap:8px}
+.var:has(input:checked){border-color:var(--gold);color:var(--gold2)}
+.var input{accent-color:var(--gold)}
+.perks{list-style:none;margin:20px 0 0;display:grid;gap:6px;font-size:.875rem;color:var(--mute)}
+.perks li{display:flex;gap:10px;align-items:center}
+.perks li::before{content:'';width:5px;height:5px;background:var(--gold);transform:rotate(45deg);flex-shrink:0}
+.perks a{text-decoration:underline;text-underline-offset:3px}
+.cogrid{display:grid;gap:40px}
+@media(min-width:900px){.cogrid{grid-template-columns:5fr 7fr;gap:70px}}
+.summ{display:flex;gap:16px;align-items:center;margin:24px 0;padding:14px;border:1px solid var(--line);border-radius:var(--r)}
+.summ picture{width:72px;flex-shrink:0;border-radius:4px;overflow:hidden}.summ img{aspect-ratio:1;object-fit:cover}
+.summ b{display:block;font-weight:400;line-height:1.4}.summ span{font-size:.875rem;color:var(--mute)}
+.tot{display:grid;grid-template-columns:1fr auto;gap:10px;padding:18px 0;border-block:1px solid var(--line)}
+.tot dt{color:var(--mute)}.tot .g{font-family:var(--disp);font-size:1.3rem;color:var(--gold2)}
+.ofm [hidden]{display:none!important}
+.ofm{display:grid;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,4vw,36px)}
+.fld{display:grid;gap:6px}
+.lbl{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+body[dir=rtl] .lbl{letter-spacing:0;font-size:.875rem}
+.ofm input,.ofm select,.ofm textarea{width:100%;background:var(--bg2);border:1px solid var(--line2);color:var(--tx);font:inherit;padding:12px 14px;border-radius:2px;min-height:48px}
+.ofm input:focus,.ofm select:focus,.ofm textarea:focus{outline:none;border-color:var(--gold)}
+.ofm [aria-invalid=true]{border-color:#c46a5a}
+.row2{display:grid;gap:14px;grid-template-columns:2fr 1fr}
+.btn.full{width:100%}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.fine{font-size:.8125rem;color:var(--mute)}.fine a{text-decoration:underline}
+.omsg{font-size:.9375rem;color:#e0a090}
+.ook{border:1px solid var(--gold);padding:22px;border-radius:var(--r)}.ook h3{color:var(--gold2);margin-bottom:8px}.ook p{color:var(--mute);margin-bottom:16px}
+.otable{width:100%;border-collapse:collapse;font-size:.875rem}.otable th,.otable td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:start;vertical-align:top}
+.otable th{color:var(--gold);font-weight:400}
 /* occasion list (gift guide) */
 .occ{display:grid;gap:60px}
 .occ h2{margin-bottom:10px}
@@ -337,7 +373,7 @@ body[dir=rtl] .fbot{letter-spacing:0;font-size:.8125rem}
 <section><div class="wrap">
   <div class="grid"><a class="card rv" data-cat="bags" href="/en/p/luxury-croc-embossed-leather-handbag-with-walnut-pearl-handle">
 <div class="ph"><picture class=""><source type="image/webp" srcset="/img/product-handbag-grey.webp"><img src="/img/product-handbag-grey.jpg" alt="Luxury Handbag – Natural Croc-Embossed Leather with Walnut &amp; Mother-of-Pearl Handle" width="800" height="1000" fetchpriority="high" decoding="async"></picture><span class="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span></div>
-<div class="m"><div class="c">Bags</div><h3>Luxury Handbag – Natural Croc-Embossed Leather with Walnut &amp; Mother-of-Pearl Handle</h3><div class="d">Width 25 cm × Height 19.5 cm × Depth 10 cm · Detachable 55 cm leather shoulder strap</div></div></a></div>
+<div class="m"><div class="c">Bags</div><h3>Luxury Handbag – Natural Croc-Embossed Leather with Walnut &amp; Mother-of-Pearl Handle</h3><div class="pr">AED 1,500</div></div></a></div>
 </div></section>
 <section class="alt"><div class="wrap"><div class="head"><div><div class="kick">FAQ</div><h2>Frequently Asked Questions</h2></div></div><div class="faq"><details class="rv"><summary>How long does a handbag take?</summary><p>Handbags are made within 40 working days because they are cut and stitched entirely by hand.</p></details></div></div></section>
 <section><div class="wrap">
@@ -356,7 +392,7 @@ body[dir=rtl] .fbot{letter-spacing:0;font-size:.8125rem}
 <a href="https://wa.me/971559396618?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20your%20pieces" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></a>
 <a href="mailto:info@muhannacraft.com" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></a></div></div>
 <div><h4>Collection</h4><ul><li><a href="/en/c/hospitality">Hospitality</a></li><li><a href="/en/c/candles">Candles</a></li><li><a href="/en/c/business">Business</a></li><li><a href="/en/c/bags">Bags</a></li><li><a href="/en/c/gifts">Gifts</a></li></ul></div>
-<div><h4>Discover</h4><ul><li><a href="/en/about">A Family Craft Since 1971</a></li><li><a href="/en/mother-of-pearl-gifts">Mother-of-Pearl Inlay Gifts</a></li><li><a href="/en/corporate-gifts">Luxury Corporate Gifts</a></li><li><a href="/en/gift-guide">Gift Guide</a></li><li><a href="/en#faq">FAQ</a></li></ul></div>
+<div><h4>Discover</h4><ul><li><a href="/en/about">A Family Craft Since 1971</a></li><li><a href="/en/mother-of-pearl-gifts">Mother-of-Pearl Inlay Gifts</a></li><li><a href="/en/corporate-gifts">Luxury Corporate Gifts</a></li><li><a href="/en/gift-guide">Gift Guide</a></li><li><a href="/en#faq">FAQ</a></li><li><a href="/en/shipping-returns">Shipping, Returns & Payment</a></li></ul></div>
 <div><h4>Contact</h4><ul>
 <li><a href="tel:+971559396618" dir="ltr">+971 55 939 6618</a></li>
 <li><a href="mailto:info@muhannacraft.com">info@muhannacraft.com</a></li>
@@ -393,6 +429,28 @@ body[dir=rtl] .fbot{letter-spacing:0;font-size:.8125rem}
   document.getElementById('pv').onclick=function(){user=true;go(-1)};document.getElementById('nxs').onclick=function(){user=true;go(1)};
   tr.addEventListener('scroll',upd,{passive:true});tr.addEventListener('pointerdown',function(){user=true});upd();
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){if(!user&&!document.hidden)go(1)},4500)}
+ var of=document.getElementById('ofm');
+ if(of){var sh=JSON.parse(of.dataset.ship),cur=of.dataset.cur,ar=of.dataset.lang==='ar',pp=document.getElementById('pp');
+  function money(n){n=Number(n).toLocaleString('en-US');return ar?n+' '+cur:cur+' '+n}
+  function vr(){var r=document.querySelector('input[name=variant]:checked');return r?{id:r.value,price:+r.dataset.price,label:r.parentNode.textContent.trim()}:null}
+  function unit(){var v=vr();return v?v.price:+pp.dataset.base}
+  function calc(){var q=Math.max(1,Math.min(50,parseInt(of.elements.qty.value)||1)),u=unit(),s=(sh[of.elements.country.value]||0)*q,v=vr();
+   pp.textContent=money(u);document.getElementById('osub').textContent=money(u*q);
+   document.getElementById('oshp').textContent=s?money(s):of.dataset.free;document.getElementById('otot').textContent=money(u*q+s);
+   document.getElementById('osz').textContent=v?v.label.split(' — ')[0]+' × '+q:'× '+q}
+  var qs=new URLSearchParams(location.search).get('size');if(qs){var rr=document.querySelector('input[name=variant][value="'+qs+'"]');if(rr)rr.checked=true}
+  document.querySelectorAll('input[name=variant]').forEach(function(r){r.onchange=calc});of.addEventListener('input',calc);calc();
+  of.addEventListener('submit',function(e){e.preventDefault();var ok=true,m=document.getElementById('omsg');m.textContent='';
+   ['name','phone','city','address'].forEach(function(k){var f=of.elements[k],good=f.checkValidity();f.setAttribute('aria-invalid',!good);if(!good)ok=false});
+   if(!ok){of.querySelector('[aria-invalid=true]').focus();return}
+   var b=of.querySelector('button[type=submit]'),bt=b.textContent;b.disabled=true;b.textContent=of.dataset.sending;var v=vr();
+   var data={slug:of.dataset.slug,lang:of.dataset.lang,variant:v?v.id:null,qty:+of.elements.qty.value,name:of.elements.name.value,phone:of.elements.phone.value,email:of.elements.email.value,
+    country:of.elements.country.value,city:of.elements.city.value,address:of.elements.address.value,notes:of.elements.notes.value,website:of.elements.website.value};
+   fetch('/api/order',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}).then(function(r){return r.json()}).then(function(j){
+    if(!j.ok)throw 0;var k=document.getElementById('ook'),p=k.querySelector('p');p.textContent=p.dataset.t.replace('{id}',j.id);
+    document.getElementById('owa').href='https://wa.me/'+of.dataset.wa+'?text='+encodeURIComponent((ar?'طلب جديد رقم ':'New order ')+j.id);
+    Array.prototype.forEach.call(of.children,function(c){if(c!==k)c.hidden=true});k.hidden=false;k.scrollIntoView({behavior:'smooth',block:'center'})
+   }).catch(function(){m.textContent=of.dataset.err;b.disabled=false;b.textContent=bt})})}
  var th=document.querySelectorAll('.thumbs button'),mp=document.querySelector('.gal .main');
  th.forEach(function(b){b.onclick=function(){th.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');
    mp.innerHTML=b.dataset.pic}});

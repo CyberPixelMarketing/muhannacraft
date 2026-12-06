@@ -136,6 +136,34 @@ function prose(p, lang) {
     : `The ${p.en.split(' – ')[0]} is handcrafted to order by ${C.brand} in Dubai from ${mats}. ${line}${custom} Every piece is shaped and finished by hand, so no two are exactly alike.`;
 }
 
+/* ---------- shop: prices, shipping, cash on delivery ---------- */
+const COUNTRIES = [['AE', 'United Arab Emirates', 'الإمارات العربية المتحدة'], ['SA', 'Saudi Arabia', 'السعودية'], ['QA', 'Qatar', 'قطر'],
+  ['KW', 'Kuwait', 'الكويت'], ['BH', 'Bahrain', 'البحرين'], ['OM', 'Oman', 'عُمان']];
+const shipFee = cc => (C.shipping && C.shipping[cc] != null ? C.shipping[cc] : 70);
+const minPrice = p => p.variants ? Math.min(...p.variants.map(v => v.price)) : p.price;
+const fmt = n => Number(n).toLocaleString('en-US');
+const money = (n, lang) => lang === 'ar' ? `${fmt(n)} درهم` : `AED ${fmt(n)}`;
+const priceLabel = (p, lang) => !p.price ? '' : (p.variants ? (lang === 'ar' ? 'من ' : 'From ') : '') + money(minPrice(p), lang);
+const policyUrl = lang => lang === 'ar' ? '/shipping-returns' : '/en/shipping-returns';
+const SHOP = {
+  ar: { price: 'السعر', size: 'المقاس', qty: 'الكمية', buy: 'اطلب الآن — الدفع عند الاستلام', cod: 'الدفع نقداً عند الاستلام',
+    formTitle: 'إتمام الطلب', name: 'الاسم الكامل', phone: 'رقم الهاتف (واتساب)', email: 'البريد الإلكتروني (اختياري)', country: 'الدولة',
+    city: 'المدينة / الإمارة', address: 'العنوان بالتفصيل', notes: 'ملاحظات أو نص التخصيص (اختياري)', subtotal: 'المجموع الفرعي',
+    shippingL: 'الشحن', free: 'مجاني', total: 'الإجمالي', submit: 'تأكيد الطلب', sending: 'جارٍ الإرسال…',
+    ok: 'تم استلام طلبك بنجاح', okText: 'رقم الطلب: {id}. سنتواصل معك عبر الهاتف أو واتساب لتأكيد الطلب وموعد التوصيل. الدفع نقداً عند الاستلام.',
+    okWa: 'أرسل رقم الطلب عبر واتساب', err: 'تعذّر إرسال الطلب. حاول مرة أخرى أو اطلب عبر واتساب.',
+    agree: 'بتأكيد الطلب أنت توافق على', policy: 'سياسة الشحن والإرجاع', shipNote: 'توصيل مجاني داخل الإمارات · 70 درهم لكل قطعة لدول الخليج',
+    retNote: 'الإرجاع خلال 14 يوماً للقطع التالفة فقط', orWa: 'أو اطلب عبر واتساب' },
+  en: { price: 'Price', size: 'Size', qty: 'Quantity', buy: 'Order now — cash on delivery', cod: 'Cash on delivery',
+    formTitle: 'Checkout', name: 'Full name', phone: 'Phone (WhatsApp)', email: 'Email (optional)', country: 'Country',
+    city: 'City / Emirate', address: 'Full address', notes: 'Notes or personalisation text (optional)', subtotal: 'Subtotal',
+    shippingL: 'Shipping', free: 'Free', total: 'Total', submit: 'Place order', sending: 'Sending…',
+    ok: 'Your order has been received', okText: 'Order number: {id}. We will call or WhatsApp you to confirm the order and delivery date. Payment is cash on delivery.',
+    okWa: 'Send the order number on WhatsApp', err: 'The order could not be sent. Please try again or order on WhatsApp.',
+    agree: 'By placing the order you agree to our', policy: 'shipping & returns policy', shipNote: 'Free delivery in the UAE · AED 70 per piece to GCC countries',
+    retNote: 'Returns within 14 days for damaged items only', orWa: 'or order on WhatsApp' }
+};
+
 const OCC = {
   hospitality: { en: ['Majlis', 'Ramadan & Eid', 'Housewarming', 'Hotels & offices'], ar: ['المجلس', 'رمضان والعيد', 'البيت الجديد', 'الفنادق والمكاتب'] },
   candles: { en: ['Dining table', 'Ramadan evenings', 'Weddings', 'Housewarming'], ar: ['طاولة الطعام', 'أمسيات رمضان', 'الأعراس', 'البيت الجديد'] },
@@ -378,6 +406,42 @@ body[dir=rtl] .spec dt{letter-spacing:0;font-size:.875rem}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
 .tags a,.tags span{border:1px solid var(--line);padding:5px 12px;font-size:.8125rem;color:var(--mute)}
 .note{font-size:.875rem;color:var(--mute);margin-top:18px}
+/* shop */
+.card .pr{font-size:.9375rem;color:var(--gold2);margin-top:2px}
+.pprice{font-family:var(--disp);font-size:2rem;color:var(--gold2);line-height:1.2}
+.cod{font-size:.8125rem;color:var(--mute);margin:6px 0 22px}
+.buy{margin-bottom:8px}
+.vars{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.var{border:1px solid var(--line2);padding:10px 14px;cursor:pointer;font-size:.9375rem;display:flex;align-items:center;gap:8px}
+.var:has(input:checked){border-color:var(--gold);color:var(--gold2)}
+.var input{accent-color:var(--gold)}
+.perks{list-style:none;margin:20px 0 0;display:grid;gap:6px;font-size:.875rem;color:var(--mute)}
+.perks li{display:flex;gap:10px;align-items:center}
+.perks li::before{content:'';width:5px;height:5px;background:var(--gold);transform:rotate(45deg);flex-shrink:0}
+.perks a{text-decoration:underline;text-underline-offset:3px}
+.cogrid{display:grid;gap:40px}
+@media(min-width:900px){.cogrid{grid-template-columns:5fr 7fr;gap:70px}}
+.summ{display:flex;gap:16px;align-items:center;margin:24px 0;padding:14px;border:1px solid var(--line);border-radius:var(--r)}
+.summ picture{width:72px;flex-shrink:0;border-radius:4px;overflow:hidden}.summ img{aspect-ratio:1;object-fit:cover}
+.summ b{display:block;font-weight:400;line-height:1.4}.summ span{font-size:.875rem;color:var(--mute)}
+.tot{display:grid;grid-template-columns:1fr auto;gap:10px;padding:18px 0;border-block:1px solid var(--line)}
+.tot dt{color:var(--mute)}.tot .g{font-family:var(--disp);font-size:1.3rem;color:var(--gold2)}
+.ofm [hidden]{display:none!important}
+.ofm{display:grid;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,4vw,36px)}
+.fld{display:grid;gap:6px}
+.lbl{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+body[dir=rtl] .lbl{letter-spacing:0;font-size:.875rem}
+.ofm input,.ofm select,.ofm textarea{width:100%;background:var(--bg2);border:1px solid var(--line2);color:var(--tx);font:inherit;padding:12px 14px;border-radius:2px;min-height:48px}
+.ofm input:focus,.ofm select:focus,.ofm textarea:focus{outline:none;border-color:var(--gold)}
+.ofm [aria-invalid=true]{border-color:#c46a5a}
+.row2{display:grid;gap:14px;grid-template-columns:2fr 1fr}
+.btn.full{width:100%}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.fine{font-size:.8125rem;color:var(--mute)}.fine a{text-decoration:underline}
+.omsg{font-size:.9375rem;color:#e0a090}
+.ook{border:1px solid var(--gold);padding:22px;border-radius:var(--r)}.ook h3{color:var(--gold2);margin-bottom:8px}.ook p{color:var(--mute);margin-bottom:16px}
+.otable{width:100%;border-collapse:collapse;font-size:.875rem}.otable th,.otable td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:start;vertical-align:top}
+.otable th{color:var(--gold);font-weight:400}
 /* occasion list (gift guide) */
 .occ{display:grid;gap:60px}
 .occ h2{margin-bottom:10px}
@@ -568,7 +632,7 @@ function footer(lang) {
 <a href="${wa(hello(lang))}" target="_blank" rel="noopener" aria-label="WhatsApp">${I.wa(18)}</a>
 <a href="mailto:${C.email}" aria-label="${esc(t.email)}">${I.mail(18)}</a></div></div>
 <div><h4>${esc(t.collection)}</h4><ul>${D.categories.map(c => `<li><a href="${curl(c, lang)}">${esc(isAr ? c.ar : c.en)}</a></li>`).join('')}</ul></div>
-<div><h4>${isAr ? 'اكتشف' : 'Discover'}</h4><ul>${D.pages.map(g => `<li><a href="${gurl(g, lang)}">${esc(L(g, 'h1', lang))}</a></li>`).join('')}<li><a href="${home(lang)}#faq">${esc(t.faq)}</a></li></ul></div>
+<div><h4>${isAr ? 'اكتشف' : 'Discover'}</h4><ul>${D.pages.map(g => `<li><a href="${gurl(g, lang)}">${esc(L(g, 'h1', lang))}</a></li>`).join('')}<li><a href="${home(lang)}#faq">${esc(t.faq)}</a></li><li><a href="${policyUrl(lang)}">${isAr ? 'الشحن والإرجاع والدفع' : 'Shipping, Returns & Payment'}</a></li></ul></div>
 <div><h4>${esc(t.contact)}</h4><ul>
 <li><a href="tel:${C.phone.replace(/\s/g, '')}" dir="ltr">${esc(C.phone)}</a></li>
 <li><a href="mailto:${C.email}">${esc(C.email)}</a></li>
@@ -605,6 +669,28 @@ function footer(lang) {
   document.getElementById('pv').onclick=function(){user=true;go(-1)};document.getElementById('nxs').onclick=function(){user=true;go(1)};
   tr.addEventListener('scroll',upd,{passive:true});tr.addEventListener('pointerdown',function(){user=true});upd();
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){if(!user&&!document.hidden)go(1)},4500)}
+ var of=document.getElementById('ofm');
+ if(of){var sh=JSON.parse(of.dataset.ship),cur=of.dataset.cur,ar=of.dataset.lang==='ar',pp=document.getElementById('pp');
+  function money(n){n=Number(n).toLocaleString('en-US');return ar?n+' '+cur:cur+' '+n}
+  function vr(){var r=document.querySelector('input[name=variant]:checked');return r?{id:r.value,price:+r.dataset.price,label:r.parentNode.textContent.trim()}:null}
+  function unit(){var v=vr();return v?v.price:+pp.dataset.base}
+  function calc(){var q=Math.max(1,Math.min(50,parseInt(of.elements.qty.value)||1)),u=unit(),s=(sh[of.elements.country.value]||0)*q,v=vr();
+   pp.textContent=money(u);document.getElementById('osub').textContent=money(u*q);
+   document.getElementById('oshp').textContent=s?money(s):of.dataset.free;document.getElementById('otot').textContent=money(u*q+s);
+   document.getElementById('osz').textContent=v?v.label.split(' — ')[0]+' × '+q:'× '+q}
+  var qs=new URLSearchParams(location.search).get('size');if(qs){var rr=document.querySelector('input[name=variant][value="'+qs+'"]');if(rr)rr.checked=true}
+  document.querySelectorAll('input[name=variant]').forEach(function(r){r.onchange=calc});of.addEventListener('input',calc);calc();
+  of.addEventListener('submit',function(e){e.preventDefault();var ok=true,m=document.getElementById('omsg');m.textContent='';
+   ['name','phone','city','address'].forEach(function(k){var f=of.elements[k],good=f.checkValidity();f.setAttribute('aria-invalid',!good);if(!good)ok=false});
+   if(!ok){of.querySelector('[aria-invalid=true]').focus();return}
+   var b=of.querySelector('button[type=submit]'),bt=b.textContent;b.disabled=true;b.textContent=of.dataset.sending;var v=vr();
+   var data={slug:of.dataset.slug,lang:of.dataset.lang,variant:v?v.id:null,qty:+of.elements.qty.value,name:of.elements.name.value,phone:of.elements.phone.value,email:of.elements.email.value,
+    country:of.elements.country.value,city:of.elements.city.value,address:of.elements.address.value,notes:of.elements.notes.value,website:of.elements.website.value};
+   fetch('/api/order',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}).then(function(r){return r.json()}).then(function(j){
+    if(!j.ok)throw 0;var k=document.getElementById('ook'),p=k.querySelector('p');p.textContent=p.dataset.t.replace('{id}',j.id);
+    document.getElementById('owa').href='https://wa.me/'+of.dataset.wa+'?text='+encodeURIComponent((ar?'طلب جديد رقم ':'New order ')+j.id);
+    Array.prototype.forEach.call(of.children,function(c){if(c!==k)c.hidden=true});k.hidden=false;k.scrollIntoView({behavior:'smooth',block:'center'})
+   }).catch(function(){m.textContent=of.dataset.err;b.disabled=false;b.textContent=bt})})}
  var th=document.querySelectorAll('.thumbs button'),mp=document.querySelector('.gal .main');
  th.forEach(function(b){b.onclick=function(){th.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');
    mp.innerHTML=b.dataset.pic}});
@@ -618,7 +704,7 @@ const card = (p, lang, i = 9) => {
   const c = cat(p.cat);
   return `<a class="card rv" data-cat="${p.cat}" href="${purl(p, lang)}">
 <div class="ph">${pic(p.img, nm(p, lang), { eager: i < 2 })}<span class="go">${I.arrow}</span></div>
-<div class="m"><div class="c">${esc(c ? (lang === 'ar' ? c.ar : c.en) : '')}</div><h3>${esc(nm(p, lang))}</h3><div class="d">${esc(lang === 'ar' ? p.dimsAr : p.dims)}</div></div></a>`;
+<div class="m"><div class="c">${esc(c ? (lang === 'ar' ? c.ar : c.en) : '')}</div><h3>${esc(nm(p, lang))}</h3>${p.price ? `<div class="pr">${esc(priceLabel(p, lang))}</div>` : `<div class="d">${esc(lang === 'ar' ? p.dimsAr : p.dims)}</div>`}</div></a>`;
 };
 const crumbs = (lang, trail) => `<nav class="crumb" aria-label="Breadcrumb"><a href="${home(lang)}">${esc(T[lang].home)}</a>${trail.map(([h, l]) => `<span>/</span>${h ? `<a href="${h}">${esc(l)}</a>` : `<span aria-current="page">${esc(l)}</span>`}`).join('')}</nav>`;
 const faqBlock = (list, lang) => `<div class="faq">${list.map(f => `<details class="rv"><summary>${esc(L(f, 'q', lang))}</summary><p>${esc(L(f, 'a', lang))}</p></details>`).join('')}</div>`;
@@ -684,14 +770,26 @@ const productLD = (p, lang) => {
   };
   // Offers are only valid for Google when a price is present. Add "price" in products.json to enable.
   if (p.price) {
-    o.offers = {
-      '@type': 'Offer', url: ORIGIN + purl(p, lang), price: String(p.price), priceCurrency: 'AED',
-      availability: 'https://schema.org/MadeToOrder', itemCondition: 'https://schema.org/NewCondition',
-      seller: { '@id': ORIGIN + '/#org' },
-      shippingDetails: { '@type': 'OfferShippingDetails', shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'AE' },
-        deliveryTime: { '@type': 'ShippingDeliveryTime', handlingTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: p.bags ? 40 : 7, unitCode: 'DAY' },
-          transitTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: 3, unitCode: 'DAY' } } }
-    };
+    const shippingDetails = COUNTRIES.map(([cc]) => ({
+      '@type': 'OfferShippingDetails',
+      shippingRate: { '@type': 'MonetaryAmount', value: shipFee(cc), currency: 'AED' },
+      shippingDestination: { '@type': 'DefinedRegion', addressCountry: cc },
+      deliveryTime: { '@type': 'ShippingDeliveryTime',
+        handlingTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: p.bags ? 40 : 7, unitCode: 'DAY' },
+        transitTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: cc === 'AE' ? 3 : 7, unitCode: 'DAY' } }
+    }));
+    const ret = { '@type': 'MerchantReturnPolicy', applicableCountry: COUNTRIES.map(c => c[0]),
+      returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow', merchantReturnDays: C.returnDays || 14,
+      returnMethod: 'https://schema.org/ReturnByMail', returnFees: 'https://schema.org/FreeReturn',
+      itemCondition: 'https://schema.org/DamagedCondition', merchantReturnLink: ORIGIN + policyUrl(lang) };
+    const mk = (price, suffix = '', vname) => ({
+      '@type': 'Offer', url: ORIGIN + purl(p, lang) + suffix, price: String(price), priceCurrency: 'AED',
+      ...(vname ? { name: vname } : {}),
+      availability: 'https://schema.org/InStock', itemCondition: 'https://schema.org/NewCondition',
+      acceptedPaymentMethod: { '@type': 'PaymentMethod', name: 'Cash on delivery' },
+      seller: { '@id': ORIGIN + '/#org' }, shippingDetails, hasMerchantReturnPolicy: ret
+    });
+    o.offers = p.variants ? p.variants.map(v => mk(v.price, '?size=' + v.id, lang === 'ar' ? v.ar : v.en)) : mk(p.price);
   }
   return o;
 };
@@ -871,6 +969,42 @@ ${footer(lang)}`;
     image: absImg(g.img), ld, type: g.slug === 'about' ? 'website' : 'article' }) + body;
 }
 
+/* ---------- buy box + cash-on-delivery checkout ---------- */
+function buyBox(p, lang) {
+  const s = SHOP[lang], isAr = lang === 'ar', name = nm(p, lang);
+  const ship = JSON.stringify(Object.fromEntries(COUNTRIES.map(([cc]) => [cc, shipFee(cc)])));
+  return `<div class="buy" id="buy">
+  ${p.variants ? `<div class="fld"><span class="lbl">${esc(s.size)}</span><div class="vars" role="radiogroup">${p.variants.map((v, i) => `<label class="var"><input type="radio" name="variant" value="${v.id}" data-price="${v.price}"${i === 0 ? ' checked' : ''}> <span>${esc(isAr ? v.ar : v.en)} — ${esc(money(v.price, lang))}</span></label>`).join('')}</div></div>` : ''}
+  <div class="btns"><a class="btn gold" href="#checkout">${esc(s.buy)}</a>
+  <a class="btn" href="${wa((isAr ? 'مرحباً، أود طلب: ' : 'Hello, I would like to order: ') + name + ' — ' + ORIGIN + purl(p, lang))}" target="_blank" rel="noopener">${I.wa(16)} ${esc(s.orWa)}</a></div>
+  <ul class="perks"><li>${esc(s.cod)}</li><li>${esc(s.shipNote)}</li><li><a href="${policyUrl(lang)}">${esc(s.retNote)}</a></li></ul>
+</div>`;
+}
+function checkoutSection(p, lang) {
+  const s = SHOP[lang], isAr = lang === 'ar';
+  const ship = JSON.stringify(Object.fromEntries(COUNTRIES.map(([cc]) => [cc, shipFee(cc)])));
+  return `<section class="alt" id="checkout"><div class="wrap"><div class="cogrid">
+<div><div class="kick">${esc(s.cod)}</div><h2>${esc(s.formTitle)}</h2>
+<div class="summ">${pic(p.img, nm(p, lang), { w: 160, h: 160 })}<div><b>${esc(nm(p, lang))}</b><span id="osz"></span></div></div>
+<dl class="tot"><dt>${esc(s.subtotal)}</dt><dd id="osub">—</dd><dt>${esc(s.shippingL)}</dt><dd id="oshp">—</dd><dt class="g">${esc(s.total)}</dt><dd class="g" id="otot">—</dd></dl>
+<ul class="perks"><li>${esc(s.cod)}</li><li>${esc(s.shipNote)}</li><li>${esc(s.retNote)}</li></ul></div>
+<form id="ofm" class="ofm" data-slug="${p.slug}" data-lang="${lang}" data-ship='${ship}' data-cur="${isAr ? 'درهم' : 'AED'}" data-free="${esc(s.free)}" data-wa="${C.whatsapp}" data-sending="${esc(s.sending)}" data-err="${esc(s.err)}" novalidate>
+<input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+<label class="fld"><span class="lbl">${esc(s.name)}</span><input name="name" required minlength="2" maxlength="80" autocomplete="name"></label>
+<label class="fld"><span class="lbl">${esc(s.phone)}</span><input name="phone" required type="tel" inputmode="tel" pattern="[0-9+ ()-]{7,20}" autocomplete="tel" dir="ltr" placeholder="+971 5X XXX XXXX"></label>
+<label class="fld"><span class="lbl">${esc(s.email)}</span><input name="email" type="email" maxlength="120" autocomplete="email" dir="ltr"></label>
+<div class="row2"><label class="fld"><span class="lbl">${esc(s.country)}</span><select name="country" required>${COUNTRIES.map(([cc, en, ar]) => `<option value="${cc}">${esc(isAr ? ar : en)}</option>`).join('')}</select></label>
+<label class="fld"><span class="lbl">${esc(s.qty)}</span><input name="qty" type="number" min="1" max="50" value="1" required></label></div>
+<label class="fld"><span class="lbl">${esc(s.city)}</span><input name="city" required maxlength="80" autocomplete="address-level2"></label>
+<label class="fld"><span class="lbl">${esc(s.address)}</span><textarea name="address" required minlength="5" maxlength="300" rows="2" autocomplete="street-address"></textarea></label>
+<label class="fld"><span class="lbl">${esc(s.notes)}</span><textarea name="notes" maxlength="500" rows="2"></textarea></label>
+<button class="btn gold full" type="submit">${esc(s.submit)}</button>
+<p class="fine">${esc(s.agree)} <a href="${policyUrl(lang)}">${esc(s.policy)}</a>.</p>
+<div class="omsg" id="omsg" role="status" aria-live="polite"></div>
+<div class="ook" id="ook" hidden><h3>${esc(s.ok)}</h3><p data-t="${esc(s.okText)}"></p><a class="btn" id="owa" target="_blank" rel="noopener">${I.wa(16)} ${esc(s.okWa)}</a></div>
+</form></div></div></section>`;
+}
+
 /* ---------- product page ---------- */
 function buildProduct(p, lang) {
   const t = T[lang], isAr = lang === 'ar';
@@ -894,6 +1028,7 @@ function buildProduct(p, lang) {
     <div class="pinfo rv">
       <div class="kick">${esc(isAr ? c.ar : c.en)}</div>
       <h1>${esc(name)}</h1>
+      ${p.price ? `<div class="pprice" id="pp" data-base="${minPrice(p)}">${esc(money(minPrice(p), lang))}</div><div class="cod">${esc(SHOP[lang].cod)} · ${esc(SHOP[lang].shipNote)}</div>` : ''}
       <p class="desc">${esc(prose(p, lang))}</p>
       <ul class="feats">${feats.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
       <dl class="spec">
@@ -903,14 +1038,14 @@ function buildProduct(p, lang) {
         <dt>${esc(t.shipping)}</dt><dd>${esc(ship)}</dd>
       </dl>
       <div class="tags" aria-label="${esc(t.idealFor)}"><span style="border:0;padding-inline-start:0;color:var(--gold)">${esc(t.idealFor)}</span>${(OCC[p.cat] ? OCC[p.cat][lang] : []).map(o => `<span>${esc(o)}</span>`).join('')}</div>
-      <div class="btns">
+      ${p.price ? buyBox(p, lang) : `<div class="btns">
         <a class="btn gold" href="${wa((isAr ? 'مرحباً، أود طلب: ' : 'Hello, I would like to order: ') + name + ' — ' + ORIGIN + purl(p, lang))}" target="_blank" rel="noopener">${I.wa(16)} ${esc(t.order)}</a>
-        <a class="btn" href="${curl(c, lang)}">${esc(isAr ? c.ar : c.en)}</a>
-      </div>
+      </div>`}
       <p class="note">${esc(isAr ? C.madeToOrderAr : C.madeToOrder)}</p>
     </div>
   </div>
 </div>
+${p.price ? checkoutSection(p, lang) : ''}
 <section><div class="wrap">
   <div class="head"><div><div class="kick">${esc(t.collection)}</div><h2>${esc(t.related)}</h2></div><a class="btn" href="${home(lang)}#collection">${esc(t.viewAll)}</a></div>
   <div class="grid g4">${rel.map(x => card(x, lang)).join('')}</div>
@@ -922,6 +1057,106 @@ ${footer(lang)}`;
     canonical: purl(p, lang), altUrl: purl(p, isAr ? 'en' : 'ar'), image: absImg(p.img), type: 'product',
     ld: [productLD(p, lang), crumbLD(lang, [[home(lang) + '#collection', t.collection], [curl(c, lang), isAr ? c.ar : c.en], [purl(p, lang), name]])]
   }) + body;
+}
+
+/* ---------- shipping, returns & payment policy ---------- */
+const POLICY = {
+  ar: { title: 'الشحن والإرجاع والدفع | مهنّا كرافت', h1: 'الشحن والإرجاع والدفع',
+    meta: 'سياسة مهنّا كرافت: الدفع نقداً عند الاستلام، توصيل مجاني داخل الإمارات، 70 درهم لكل قطعة لدول الخليج، والإرجاع خلال 14 يوماً للقطع التالفة.',
+    sec: [
+      ['الدفع', ['جميع الطلبات تُدفع نقداً عند الاستلام. لا نطلب أي دفعة مسبقة عبر الموقع.', 'الأسعار معروضة بالدرهم الإماراتي، والسعر المعروض في صفحة المنتج هو نفس السعر عند إتمام الطلب.']],
+      ['كيف تطلب', ['اختر القطعة، ثم املأ نموذج الطلب في صفحة المنتج (الاسم، الهاتف، العنوان). سنتواصل معك عبر الهاتف أو واتساب لتأكيد الطلب وموعد التوصيل.', 'يمكنك أيضاً الطلب مباشرة عبر واتساب على ' + C.phone + '.']],
+      ['مدة التنفيذ', ['كل قطعة تُصنع يدوياً عند الطلب. تُشحن معظم القطع خلال 7 أيام عمل، والحقائب خلال 40 يوم عمل.']],
+      ['الشحن', ['التوصيل مجاني داخل دولة الإمارات العربية المتحدة.', 'دول الخليج (السعودية، قطر، الكويت، البحرين، عُمان): 70 درهم لكل قطعة.', 'للطلبات خارج الخليج تواصل معنا عبر واتساب.']],
+      ['الإرجاع والاستبدال', ['نقبل الإرجاع خلال 14 يوماً من الاستلام للقطع التي وصلت تالفة فقط.', 'لطلب الإرجاع، راسلنا عبر واتساب أو البريد ' + C.email + ' مع رقم الطلب وصور واضحة للضرر خلال 14 يوماً. بعد التأكيد نستلم القطعة مجاناً ونرسل بديلاً أو نعيد المبلغ كاملاً خلال 14 يوماً من استلامها.', 'القطع المخصصة بالاسم أو العبارة، والقطع السليمة، لا تُرجع لأنها تُصنع خصيصاً لك.']],
+      ['الخصوصية', ['نستخدم بيانات الطلب (الاسم، الهاتف، العنوان) فقط لتجهيز طلبك وتوصيله والتواصل معك بشأنه، ولا نشاركها مع أي طرف آخر غير شركة التوصيل.']],
+      ['تواصل معنا', [C.brandAr + ' — ' + C.cityAr + '، الإمارات العربية المتحدة · هاتف وواتساب: ' + C.phone + ' · البريد: ' + C.email]]
+    ] },
+  en: { title: 'Shipping, Returns & Payment | Muhanna Craft', h1: 'Shipping, Returns & Payment',
+    meta: 'Muhanna Craft policy: cash on delivery, free delivery in the UAE, AED 70 per piece to GCC countries, and returns within 14 days for damaged items.',
+    sec: [
+      ['Payment', ['All orders are paid in cash on delivery. No payment is taken on the website.', 'Prices are shown in UAE dirhams (AED), and the price on the product page is the price you pay at checkout.']],
+      ['How to order', ['Choose a piece and fill in the order form on its product page (name, phone, address). We will call or WhatsApp you to confirm the order and delivery date.', 'You can also order directly on WhatsApp at ' + C.phone + '.']],
+      ['Production time', ['Every piece is handmade to order. Most pieces ship within 7 working days; handbags within 40 working days.']],
+      ['Shipping', ['Delivery is free within the United Arab Emirates.', 'GCC countries (Saudi Arabia, Qatar, Kuwait, Bahrain, Oman): AED 70 per piece.', 'For orders outside the GCC, contact us on WhatsApp.']],
+      ['Returns & exchanges', ['We accept returns within 14 days of delivery for items that arrive damaged only.', 'To request a return, message us on WhatsApp or email ' + C.email + ' with your order number and clear photos of the damage within 14 days. Once confirmed, we collect the item free of charge and send a replacement or a full refund within 14 days of receiving it.', 'Personalised pieces (names or phrases) and undamaged items cannot be returned, as they are made specially for you.']],
+      ['Privacy', ['We use your order details (name, phone, address) only to prepare, deliver and contact you about your order, and share them only with our delivery partner.']],
+      ['Contact', [C.brand + ' — ' + C.city + ', United Arab Emirates · Phone & WhatsApp: ' + C.phone + ' · Email: ' + C.email]]
+    ] }
+};
+function buildPolicy(lang) {
+  const P = POLICY[lang], isAr = lang === 'ar';
+  const body = `${header(lang, { altHref: policyUrl(isAr ? 'en' : 'ar'), solid: true })}
+<main id="main">
+<div class="ph-hero"><div class="wrap">${crumbs(lang, [[null, P.h1]])}<h1>${esc(P.h1)}</h1><p class="lede">${esc(P.meta)}</p></div></div>
+<section><div class="wrap"><div class="prose">${P.sec.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map(x => `<p>${esc(x)}</p>`).join('')}`).join('')}</div></div></section>
+</main>
+${footer(lang)}`;
+  return head({ lang, title: P.title, desc: P.meta, canonical: policyUrl(lang), altUrl: policyUrl(isAr ? 'en' : 'ar'),
+    image: ORIGIN + '/img/banner-poster.jpg', ld: [crumbLD(lang, [[policyUrl(lang), P.h1]])] }) + body;
+}
+
+/* ---------- private orders page (/orders) ---------- */
+function buildOrdersAdmin() {
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Orders · Muhanna Craft</title><style>${CSS}
+body{padding:40px 0}.wrap{max-width:1400px}.bar2{display:flex;gap:10px;margin:24px 0}.bar2 input{background:var(--bg2);border:1px solid var(--line2);color:var(--tx);padding:12px;min-width:260px}
+.otable td small{display:block;color:var(--mute)}</style></head><body dir="ltr"><div class="wrap">
+<h2>Orders</h2><div class="bar2"><input id="k" type="password" placeholder="Admin password"><button class="btn gold" id="go">Load orders</button></div>
+<p id="st" style="color:var(--mute)"></p>
+<div style="overflow:auto"><table class="otable"><thead><tr><th>Date</th><th>Order</th><th>Product</th><th>Qty</th><th>Total</th><th>Customer</th><th>Address</th><th>Notes</th></tr></thead><tbody id="tb"></tbody></table></div>
+</div><script>
+var k=document.getElementById('k');try{k.value=localStorage.getItem('mc_k')||''}catch(e){}
+function e(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function load(){document.getElementById('st').textContent='Loading…';try{localStorage.setItem('mc_k',k.value)}catch(x){}
+fetch('/api/orders',{headers:{'x-admin-key':k.value}}).then(function(r){if(r.status===401)throw 'Wrong password';return r.json()}).then(function(j){
+document.getElementById('st').textContent=j.orders.length+' orders';document.getElementById('tb').innerHTML=j.orders.map(function(o){
+return '<tr><td>'+e(new Date(o.createdAt).toLocaleString('en-GB',{timeZone:'Asia/Dubai'}))+'</td><td>'+e(o.id)+'</td><td>'+e(o.product.nameEn)+(o.product.variant?'<small>'+e(o.product.variant)+'</small>':'')+'</td><td>'+e(o.qty)+'</td><td>AED '+e(o.total)+'<small>ship '+e(o.shipping)+'</small></td><td>'+e(o.customer.name)+'<small><a href="https://wa.me/'+e(String(o.customer.phone).replace(/[^0-9]/g,''))+'" target="_blank">'+e(o.customer.phone)+'</a></small><small>'+e(o.customer.email)+'</small></td><td>'+e(o.customer.country)+' · '+e(o.customer.city)+'<small>'+e(o.customer.address)+'</small></td><td>'+e(o.notes)+'</td></tr>'}).join('')
+}).catch(function(x){document.getElementById('st').textContent=typeof x==='string'?x:'Could not load orders'})}
+document.getElementById('go').onclick=load;if(k.value)load();
+</script></body></html>`;
+}
+
+/* ---------- Google Merchant Center product feeds ---------- */
+function buildFeed(lang) {
+  const isAr = lang === 'ar';
+  const x = v => esc(String(v));
+  const GPC = { hospitality: 'Home & Garden > Decor', candles: 'Home & Garden > Decor > Candle Holders', business: 'Office Supplies > Office Instruments',
+    bags: 'Apparel & Accessories > Handbags, Wallets & Cases > Handbags', gifts: 'Home & Garden > Decor' };
+  const items = D.products.filter(p => p.price && imgFiles(p.img)).flatMap(p => {
+    const c = cat(p.cat), imgs = [p.img, ...(p.gallery || [])].filter(n => imgFiles(n));
+    const vars = p.variants ? p.variants.map(v => ({ id: `${p.slug}-${v.id}`, price: v.price, link: ORIGIN + purl(p, lang) + '?size=' + v.id, size: isAr ? v.ar : v.en, group: p.slug }))
+      : [{ id: p.slug, price: p.price, link: ORIGIN + purl(p, lang) }];
+    return vars.map(v => `  <item>
+    <g:id>${x((isAr ? 'ar-' : 'en-') + v.id)}</g:id>
+    <g:title>${x(nm(p, lang) + (v.size ? ' — ' + v.size : ''))}</g:title>
+    <g:description>${x(prose(p, lang) + ' ' + (isAr ? p.featAr : p.featEn).join('. ') + '.')}</g:description>
+    <g:link>${x(v.link)}</g:link>
+    <g:image_link>${x(absImg(p.img))}</g:image_link>
+${imgs.slice(1).map(n => `    <g:additional_image_link>${x(absImg(n))}</g:additional_image_link>`).join('\n')}
+    <g:availability>in_stock</g:availability>
+    <g:price>${v.price}.00 AED</g:price>
+    <g:brand>${x(C.brand)}</g:brand>
+    <g:condition>new</g:condition>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:google_product_category>${x(GPC[p.cat] || 'Home & Garden > Decor')}</g:google_product_category>
+    <g:product_type>${x((isAr ? 'مهنّا كرافت > ' : 'Muhanna Craft > ') + (isAr ? c.ar : c.en))}</g:product_type>
+    <g:material>${x(productLD(p, lang).material.join('/'))}</g:material>
+${v.group ? `    <g:item_group_id>${x((isAr ? 'ar-' : 'en-') + v.group)}</g:item_group_id>\n    <g:size>${x(v.size)}</g:size>` : ''}
+${COUNTRIES.map(([cc]) => `    <g:shipping><g:country>${cc}</g:country><g:price>${shipFee(cc)}.00 AED</g:price><g:min_handling_time>1</g:min_handling_time><g:max_handling_time>${p.bags ? 40 : 7}</g:max_handling_time><g:min_transit_time>1</g:min_transit_time><g:max_transit_time>${cc === 'AE' ? 3 : 7}</g:max_transit_time></g:shipping>`).join('\n')}
+    <g:custom_label_0>${x(p.cat)}</g:custom_label_0>
+  </item>`.replace(/\n\n/g, '\n'));
+  });
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+<channel>
+  <title>${x(isAr ? C.brandAr : C.brand)}</title>
+  <link>${ORIGIN}${home(lang)}</link>
+  <description>${x(isAr ? C.taglineAr : C.tagline)}</description>
+${items.join('\n')}
+</channel>
+</rss>
+`;
 }
 
 /* ---------- sitemap / robots / llms / manifest ---------- */
@@ -944,6 +1179,7 @@ ${imgs.filter(n => imgFiles(n)).map(n => `    <image:image><image:loc>${absImg(n
     ...both('/', '/en', 1.0, []),
     ...D.categories.flatMap(c => both(curl(c, 'ar'), curl(c, 'en'), 0.9, D.products.filter(p => p.cat === c.slug).map(p => p.img).slice(0, 3))),
     ...D.pages.flatMap(g => both(gurl(g, 'ar'), gurl(g, 'en'), 0.8, [g.img])),
+    ...both(policyUrl('ar'), policyUrl('en'), 0.5, []),
     ...D.products.flatMap(p => both(purl(p, 'ar'), purl(p, 'en'), 0.8, [p.img, ...(p.gallery || [])]))
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -959,6 +1195,8 @@ function buildRobots() {
   return `# ${C.brand} — ${ORIGIN}
 User-agent: *
 Allow: /
+Disallow: /orders
+Disallow: /api/
 
 # AI search and answer engines — explicitly welcomed
 ${bots.map(b => `User-agent: ${b}\nAllow: /`).join('\n')}
@@ -989,6 +1227,10 @@ function buildLlms() {
 - Materials: walnut wood, natural leather (crocodile pattern), natural mother-of-pearl inlay
 - Production: fully handcrafted, made to order; no two pieces identical
 - Lead time: ${C.shippingNote}; ${C.bagsShippingNote}
+- Payment: cash on delivery; order on the website (each product page has an order form) or on WhatsApp
+- Delivery cost: free within the UAE; AED 70 per piece to Saudi Arabia, Qatar, Kuwait, Bahrain and Oman
+- Returns: within ${C.returnDays || 14} days for items that arrive damaged; policy at ${ORIGIN}${policyUrl('en')}
+- Prices (AED): ${D.products.filter(p => p.price).map(p => `${p.en.split(' – ')[0]}${p.variants ? ' ' + p.variants.map(v => v.en.split(' (')[0] + ' ' + v.price).join(' / ') : ' ' + p.price}`).join('; ')}
 - Shipping: UAE and GCC (Saudi Arabia, Qatar, Kuwait, Bahrain, Oman); international on request
 - Personalisation: names/phrases in Kufic calligraphy on keychains and car ornaments; corporate customisation
 - Orders: WhatsApp ${C.phone} — https://wa.me/${C.whatsapp} · Email: ${C.email}
@@ -1008,6 +1250,7 @@ ${D.products.map(p => {
 - Arabic name: ${p.ar}
 - Collection: ${c ? c.en : p.cat}
 - Dimensions: ${p.dims}
+- Price: ${p.price ? (p.variants ? p.variants.map(v => v.en + ' AED ' + v.price).join(' / ') : 'AED ' + p.price) : 'on request'}
 - About: ${prose(p, 'en')}
 - Details: ${p.featEn.join('; ')}
 - URL: ${ORIGIN}${purl(p, 'en')} · ${ORIGIN}${purl(p, 'ar')}
@@ -1100,6 +1343,12 @@ function buildVercel() {
       { source: '/(.*)\\.(jpg|jpeg|png|webp|avif|svg|ico|woff2|mp4)', headers: [
         { key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }
       ] },
+      { source: '/(orders|orders/.*|api/.*)', headers: [
+        { key: 'X-Robots-Tag', value: 'noindex, nofollow' }, { key: 'Cache-Control', value: 'no-store' }
+      ] },
+      { source: '/feeds/(.*)', headers: [
+        { key: 'Cache-Control', value: 'public, max-age=3600' }, { key: 'Content-Type', value: 'application/xml; charset=utf-8' }
+      ] },
       { source: '/(robots.txt|sitemap.xml|llms.txt)', headers: [
         { key: 'Cache-Control', value: 'public, max-age=3600' }
       ] }
@@ -1116,6 +1365,11 @@ w('en/index.html', buildHome('en'));
 for (const c of D.categories) { w(`c/${c.slug}/index.html`, buildCategory(c, 'ar')); w(`en/c/${c.slug}/index.html`, buildCategory(c, 'en')); }
 for (const g of D.pages) { w(`${g.slug}/index.html`, buildGuide(g, 'ar')); w(`en/${g.slug}/index.html`, buildGuide(g, 'en')); }
 for (const p of D.products) { w(`p/${p.slug}/index.html`, buildProduct(p, 'ar')); w(`en/p/${p.slug}/index.html`, buildProduct(p, 'en')); }
+w('shipping-returns/index.html', buildPolicy('ar'));
+w('en/shipping-returns/index.html', buildPolicy('en'));
+w('orders/index.html', buildOrdersAdmin());
+w('feeds/google-ar.xml', buildFeed('ar'));
+w('feeds/google-en.xml', buildFeed('en'));
 w('sitemap.xml', buildSitemap());
 w('robots.txt', buildRobots());
 w('llms.txt', buildLlms());

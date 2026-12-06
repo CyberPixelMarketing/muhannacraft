@@ -1,0 +1,12 @@
+{
+  "name": "muhannacraft",
+  "private": true,
+  "description": "Muhanna Craft static site. Edit products.json, then run: node build.js",
+  "scripts": {
+    "build:site": "node build.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0"
+  }
+}
